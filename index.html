@@ -1,0 +1,1631 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Somos Fabricantes para Proveedores y Mayoristas | Grupo Fernández</title>
+<meta name="description" content="Somos fabricantes de autopartes, lubricantes y químicos para proveedores y mayoristas. Ofrecemos abastecimiento, compras consolidadas y soporte comercial.">
+<link rel="apple-touch-icon" sizes="57x57" href="assets/images/favicons/apple-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="assets/images/favicons/apple-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="assets/images/favicons/apple-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="assets/images/favicons/apple-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="assets/images/favicons/apple-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="assets/images/favicons/apple-icon-120x120.png"> 
+<link rel="apple-touch-icon" sizes="144x144" href="assets/images/favicons/apple-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="assets/images/favicons/apple-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/images/favicons/apple-icon-180x180.png">
+<link rel="icon" type="image/png" sizes="192x192"  href="assets/images/favicons/android-icon-192x192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="assets/images/favicons/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicons/favicon-16x16.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="assets/images/favicons/ms-icon-144x144.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="assets/css/bootstrap.min.css">
+<link rel="stylesheet" href="./assets/css/style.css">
+<link rel="stylesheet" href="./assets/css/mobile.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.9.0/css/all.min.css"
+integrity="sha512-q3eWabyZPc1XTCmF+8/LuE1ozpg5xxn7iO89yfSOd5/oKvyqLngoNGsx8jq92Y8eXJ/IRxQbEC+FGSYxtk2oiw=="
+crossorigin="anonymous" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/owl.carousel.min.css">
+<link rel="stylesheet" href="assets/css/owl.theme.default.min.css">
+<style>
+/* Separación horizontal de los subtítulos y sus líneas decorativas */
+.about-us-section .about-text,
+.mission-section .autorix-text,
+.offer-section .offer-text {
+    position: relative;
+    margin-left: 0 !important;
+    padding-left: 32px !important;
+}
+.about-us-section .about-text:before,
+.our-services-section .autorix-text:before,
+.mission-section .autorix-text:before,
+.offer-section .offer-text:before,
+.our-work-section .autorix-text:before,
+.contact-us-form .autorix-text:before {
+    display: block !important;
+    position: absolute;
+    left: 0;
+    top: -4px;
+    margin: 0;
+}
+.our-services-section .autorix-text,
+.our-work-section .autorix-text,
+.contact-us-form .autorix-text {
+    position: relative;
+    width: fit-content;
+    margin-right: auto;
+    margin-left: auto !important;
+    padding-left: 32px !important;
+}
+.home-header-section .autorix-text::before {
+    left: -32px;
+}
+.contact-us-form .autorix-text {
+    padding-left: 32px !important;
+}
+.home-header-section .autorix-text::before,
+.about-us-section .about-text::before,
+.our-services-section .autorix-text::before,
+.mission-section .autorix-text::before,
+.offer-section .offer-text::before,
+.our-work-section .autorix-text::before,
+.contact-us-form .autorix-text::before {
+    width: 28px !important;
+    height: 20px !important;
+}
+.our-services-section .our-services-car-img {
+    position: absolute;
+    top: 50% !important;
+    left: 50% !important;
+    right: auto !important;
+    transform: translate(-50%, -50%);
+    width: min(100%, 520px);
+    margin: 0;
+}
+.our-services-section .our-services-car-img img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+}
+.our-services-section .our-services-outer.position-relative {
+    min-height: 220px;
+}
+@media (max-width: 991px) {
+    .our-services-section .our-services-car-img {
+        width: 310px;
+    }
+    .our-services-section .our-services-car-img img {
+        height: 170px;
+    }
+}
+.whychoose-section .whychoose-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto 18px !important;
+    padding: 0 !important;
+    text-align: left;
+    gap: 4px;
+}
+.whychoose-section .whychoose-title::before {
+    content: "";
+    display: block;
+    flex: 0 0 28px;
+    width: 28px;
+    height: 20px;
+    background: url("./assets/images/whychoose-bars.png") center / contain no-repeat;
+}
+.home-header-section .autorix-text::before,
+.whychoose-section .whychoose-title::before,
+.our-work-section .autorix-text::before {
+    filter: brightness(0) invert(1);
+}
+.whychoose-section h2 {
+    text-align: center;
+}
+.offer-section .offer-text {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    text-align: left;
+}
+@media (max-width: 991px) {
+    .home-header-section .autorix-text,
+    .about-us-section .about-text {
+        position: relative;
+        display: block;
+        width: fit-content;
+        max-width: 100%;
+        margin-left: auto !important;
+        margin-right: auto !important;
+        padding-left: 32px !important;
+        text-align: left;
+    }
+    .home-header-section .autorix-text::before,
+    .about-us-section .about-text::before {
+        left: 0;
+    }
+}
+@media (max-width: 767px) {
+    .mission-section .autorix-text {
+        position: relative;
+        display: block;
+        width: fit-content;
+        max-width: 100%;
+        margin-left: auto !important;
+        margin-right: auto !important;
+        padding-left: 32px !important;
+        text-align: left;
+    }
+    .mission-section .autorix-text::before {
+        left: 0;
+    }
+}
+.teams-banner-section {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    line-height: 0;
+}
+.teams-banner-section picture,
+.teams-banner-section img {
+    display: block;
+    width: 100%;
+}
+.teams-banner-section img {
+    height: auto;
+}
+[data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+}
+.whychoose-carousel {
+    padding: 18px 0 28px;
+}
+.whychoose-carousel .item {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 360px;
+    margin: 0 auto;
+    padding: 12px 10px 18px;
+}
+.whychoose-carousel .blogs-section {
+    box-sizing: border-box;
+    width: 100%;
+    height: 410px;
+    min-height: 410px;
+    position: relative;
+    overflow: hidden;
+    padding: 14px;
+    background: #fff;
+    border: 1px solid #e4e9f0;
+    border-radius: 18px;
+    box-shadow: 0 10px 28px rgba(22, 34, 64, 0.09);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: left;
+    transform: none;
+    transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+}
+.whychoose-carousel .blogs-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 20px;
+    width: 38px;
+    height: 4px;
+    border-radius: 0 0 4px 4px;
+    background: #d43527;
+}
+.whychoose-carousel .blogs-section::after {
+    display: none;
+}
+.whychoose-svg-sprite {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+}
+.whychoose-carousel .owl-item.center .blogs-section {
+    transform: translateY(-5px);
+    z-index: 2;
+    border-color: rgba(212, 53, 39, 0.3);
+    box-shadow: 0 16px 36px rgba(22, 34, 64, 0.15);
+}
+.whychoose-carousel .blogs-section:hover {
+    transform: translateY(-8px);
+    z-index: 2;
+}
+.whychoose-carousel .owl-item.center .blogs-section:hover {
+    transform: translateY(-8px);
+}
+.whychoose-carousel .images-blog,
+.whychoose-carousel .images-blog figure {
+    width: 100%;
+    height: 168px;
+    margin: 0;
+    border: 0;
+    overflow: hidden;
+    border-radius: 12px;
+}
+.whychoose-carousel .images-blog img {
+    display: block;
+    width: 100%;
+    height: 168px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+.whychoose-section .whychoose-carousel .blogs-section .blogs-h5 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    margin: 0;
+    padding: 0;
+    color: #162240;
+    font-size: 17px;
+    line-height: 22px;
+    font-weight: 700;
+    letter-spacing: -0.2px;
+    text-align: left;
+    text-transform: none;
+}
+.whychoose-section .whychoose-icon-badge {
+    display: grid;
+    flex: 0 0 38px;
+    width: 38px;
+    height: 38px;
+    place-items: center;
+    color: #d43527;
+    background: rgba(212, 53, 39, 0.08);
+    border: 1px solid rgba(212, 53, 39, 0.18);
+    border-radius: 12px;
+    transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease;
+}
+.whychoose-section .whychoose-icon {
+    display: block;
+    width: 23px;
+    height: 23px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+.whychoose-carousel .blogs-section:hover .whychoose-icon-badge {
+    color: #fff;
+    background: #d43527;
+    border-color: #d43527;
+}
+.whychoose-section .whychoose-carousel .blogs-section .blogs-p {
+    flex: 1;
+    margin: 0;
+    padding: 0;
+    color: #65728a;
+    font-size: 14px;
+    line-height: 20px;
+    text-align: left;
+}
+.whychoose-section .whychoose-carousel .blogs-section .read-more {
+    display: flex;
+    align-items: center;
+    min-height: 36px;
+    margin-top: auto;
+    padding: 0;
+}
+.whychoose-section .whychoose-carousel .blogs-section .read-more a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 14px;
+    color: #c83227 !important;
+    background: rgba(212, 53, 39, 0.08);
+    border: 1px solid rgba(212, 53, 39, 0.18);
+    border-radius: 999px;
+    font-size: 13px;
+    line-height: 16px;
+    font-weight: 700;
+    margin: 0;
+    text-transform: none;
+    transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease;
+}
+.whychoose-section .whychoose-carousel .blogs-section .read-more a i {
+    color: currentColor !important;
+    font-size: 12px;
+}
+.whychoose-section .whychoose-carousel .blogs-section .read-more a:hover {
+    color: #fff !important;
+    background: #d43527;
+    border-color: #d43527;
+}
+.whychoose-section .whychoose-carousel .blogs-section .read-more a:focus-visible {
+    outline: 3px solid rgba(212, 53, 39, 0.35);
+    outline-offset: 3px;
+}
+.whychoose-carousel .owl-nav {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 4px 0 0;
+}
+.whychoose-carousel .owl-nav button.owl-prev,
+.whychoose-carousel .owl-nav button.owl-next {
+    width: 40px;
+    height: 40px;
+    margin: 0;
+    color: #162240 !important;
+    background: #fff !important;
+    border: 1px solid #e0e6ee !important;
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(22, 34, 64, 0.08);
+    transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease;
+}
+.whychoose-carousel .owl-nav button.owl-prev:hover,
+.whychoose-carousel .owl-nav button.owl-next:hover {
+    color: #fff !important;
+    background: #d43527 !important;
+    border-color: #d43527 !important;
+}
+.whychoose-carousel .owl-dots {
+    margin-top: 14px;
+}
+.whychoose-carousel .owl-dots .owl-dot span {
+    width: 8px;
+    height: 8px;
+    margin: 5px;
+    background: #d9e0e9;
+    transition: width 180ms ease, background-color 180ms ease;
+}
+.whychoose-carousel .owl-dots .owl-dot.active span {
+    width: 22px;
+    background: #d43527;
+}
+.whychoose-carousel .owl-nav button:focus-visible {
+    outline: 3px solid rgba(212, 53, 39, 0.35);
+    outline-offset: 3px;
+}
+.whychoose-carousel .owl-dots .owl-dot:focus {
+    outline: none;
+}
+.whychoose-carousel .owl-dots .owl-dot:focus-visible span {
+    outline: 2px solid #d43527;
+    outline-offset: 3px;
+}
+.whychoose-section .whychoose-description {
+    max-width: 820px;
+    margin: 8px auto 0;
+    color: rgba(238, 243, 255, 0.78);
+    font-size: 17px;
+    line-height: 25px;
+}
+.whychoose-section {
+    background:
+        radial-gradient(ellipse at 84% 10%, rgba(212, 53, 39, 0.18), transparent 28%),
+        radial-gradient(ellipse at 14% 88%, rgba(0, 20, 137, 0.55), transparent 36%),
+        linear-gradient(135deg, #071326 0%, #0a1d3d 48%, #101a2d 100%);
+}
+.whychoose-section .whychoose-title {
+    color: #fff;
+    font-size: clamp(24px, 3vw, 40px);
+    line-height: 1.1;
+    letter-spacing: -0.5px;
+}
+.whychoose-carousel .blogs-section {
+    background: linear-gradient(155deg, rgba(255, 255, 255, 0.11), rgba(255, 255, 255, 0.055));
+    border-color: rgba(255, 255, 255, 0.14);
+    border-radius: 20px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.24);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+.whychoose-carousel .blogs-section::before {
+    width: 46px;
+    background: linear-gradient(90deg, #d43527, #ff776e);
+}
+.whychoose-carousel .owl-item.center .blogs-section {
+    border-color: rgba(255, 255, 255, 0.28);
+    background: linear-gradient(155deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.07));
+    box-shadow: 0 22px 48px rgba(0, 0, 0, 0.32), 0 0 0 1px rgba(255, 255, 255, 0.05);
+    transform: scale(1.05);
+}
+.whychoose-carousel .owl-item.center .blogs-section:hover {
+    transform: scale(1.06);
+}
+.whychoose-carousel .images-blog,
+.whychoose-carousel .images-blog figure,
+.whychoose-carousel .images-blog img {
+    border-radius: 14px;
+}
+.whychoose-section .whychoose-carousel .blogs-section .blogs-h5 {
+    color: #fff;
+}
+.whychoose-section .whychoose-icon-badge {
+    color: #fff;
+    background: rgba(212, 53, 39, 0.2);
+    border-color: rgba(255, 119, 110, 0.42);
+}
+.whychoose-carousel .blogs-section:hover .whychoose-icon-badge {
+    background: #d43527;
+    border-color: #d43527;
+}
+.whychoose-section .whychoose-carousel .blogs-section .blogs-p {
+    color: rgba(230, 236, 248, 0.78);
+}
+.whychoose-section .whychoose-carousel .blogs-section .read-more a {
+    color: #ffaaa2 !important;
+    background: rgba(212, 53, 39, 0.16);
+    border-color: rgba(255, 119, 110, 0.32);
+}
+.whychoose-section .whychoose-carousel .blogs-section .read-more a:hover {
+    color: #fff !important;
+    background: #d43527;
+    border-color: #d43527;
+}
+.whychoose-carousel .owl-nav button.owl-prev,
+.whychoose-carousel .owl-nav button.owl-next {
+    color: #fff !important;
+    background: rgba(255, 255, 255, 0.08) !important;
+    border-color: rgba(255, 255, 255, 0.22) !important;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+.whychoose-carousel .owl-dots .owl-dot span {
+    background: rgba(255, 255, 255, 0.34);
+}
+.whychoose-carousel .owl-dots .owl-dot.active span {
+    background: #ff6258;
+}
+.our-work-section {
+    background: linear-gradient(115deg, var(--e-global-color-dark-blue2) 0%, var(--e-global-color-blue-f) 58%, var(--e-global-color-accent) 100%);
+}
+.our-work-section .autorix-text,
+.our-work-section h2 {
+    color: #fff;
+}
+.our-work-section .owl-carousel .owl-nav button.owl-prev span,
+.our-work-section .owl-carousel .owl-nav button.owl-next span {
+    color: #fff;
+}
+.our-work-section .case_studies_image {
+    max-width: 290px;
+    width: 100%;
+    height: 476px;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(8, 18, 45, 0.2);
+    transition: transform 240ms ease, box-shadow 240ms ease;
+}
+.our-work-section .case_studies_image:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 20px 38px rgba(8, 18, 45, 0.3);
+}
+.our-work-section .case_studies_image figure {
+    width: 100%;
+    height: 336px;
+    margin: 0;
+    overflow: hidden;
+    background: #f5f7fb;
+}
+.our-work-section .case_studies_image figure img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 300ms ease;
+}
+.our-work-section .case_studies_image:hover figure img {
+    transform: scale(1.035);
+}
+.our-work-section .case_studies_box {
+    box-sizing: border-box;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 140px;
+    min-height: 140px;
+    padding: 14px 14px 52px;
+    border-radius: 0 0 20px 20px;
+    background: #fff;
+    box-shadow: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    transition: background-color 240ms ease;
+}
+.our-work-section .case_studies_box .case-studies-title {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 0 6px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(181, 12, 9, 0.08);
+    color: var(--e-global-color-accent);
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.5px;
+}
+.our-work-section .case_studies_box .case-studies-descp {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    margin: 0;
+    color: var(--e-global-color-blue-f);
+    font-size: 16px;
+    line-height: 21px;
+    text-transform: none;
+}
+.our-work-section .case_studies_box:hover .case-studies-title {
+    background: rgba(255, 255, 255, 0.16);
+    color: #fff;
+}
+.our-work-section .case_studies_box .box-arrow {
+    position: absolute;
+    right: 14px;
+    bottom: 14px;
+    width: 38px;
+    height: 38px;
+}
+.our-work-section .case_studies_box .box-arrow a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.our-work-section .case_studies_box .box-arrow i {
+    top: 0;
+    bottom: auto;
+    right: auto;
+    left: 0;
+    width: 38px;
+    height: 38px;
+    margin: 0;
+    border: 0;
+    border-radius: 50%;
+    background: var(--e-global-color-accent);
+    box-shadow: 0 4px 10px rgba(181, 12, 9, 0.25);
+    font-size: 14px;
+    line-height: 38px;
+}
+@media (prefers-reduced-motion: reduce) {
+    .our-work-section .case_studies_image,
+    .our-work-section .case_studies_image figure img {
+        transition: none;
+    }
+}
+@media (max-width: 767px) {
+    .whychoose-carousel .blogs-section,
+    .whychoose-carousel .owl-item.center .blogs-section {
+        height: 400px;
+        min-height: 400px;
+    }
+    .whychoose-carousel .images-blog,
+    .whychoose-carousel .images-blog figure,
+    .whychoose-carousel .images-blog img {
+        height: 156px;
+    }
+    .whychoose-carousel .owl-item.center .blogs-section:hover {
+        transform: scale(1.05);
+    }
+    .whychoose-carousel .blogs-section:hover {
+        transform: translateY(-6px);
+    }
+    .whychoose-carousel .owl-item.center .blogs-section {
+        transform: scale(1.04);
+    }
+    .whychoose-section .whychoose-description {
+        padding: 0 16px;
+        font-size: 16px;
+        line-height: 24px;
+    }
+}
+.banner-img-width {
+    width: 100%;
+    max-width: 760px;
+    height: auto;
+}
+@media (max-width: 1350px) {
+    .banner-img-width {
+        max-width: 620px;
+    }
+}
+@media (max-width: 991px) {
+    .banner-img-width {
+        max-width: 520px;
+    }
+}
+.home-banner-section .carousel-inner .home-banner-text {
+    position: relative;
+    top: -30px;
+}
+@media (max-width: 991px) {
+    .home-banner-section .carousel-inner .home-banner-text {
+        top: -10px;
+    }
+}
+@media (max-width: 767px) {
+    .home-banner-section .carousel-inner .home-banner-text {
+        top: 0;
+    }
+}
+@media (min-width: 992px) {
+    .about-us-section::before {
+        display: block;
+        background-image: url("./assets/images/quiene-somos.png");
+        background-position: center;
+        background-size: cover;
+        -webkit-mask-image: url("./assets/images/aboutus-background.png");
+        -webkit-mask-position: left top;
+        -webkit-mask-repeat: no-repeat;
+        mask-image: url("./assets/images/aboutus-background.png");
+        mask-position: left top;
+        mask-repeat: no-repeat;
+    }
+    .about-us-section .about-figure {
+        display: none;
+    }
+}
+@media (min-width: 992px) {
+    .home-banner-section .banner-img {
+        right: clamp(-48px, -3vw, -24px);
+    }
+}
+.product-banners-section {
+    padding: 0;
+    background: #f7f8fb;
+}
+.our-work-section {
+    padding-bottom: 0;
+}
+.product-banners-section > .container {
+    width: 100%;
+    max-width: none;
+    padding-right: 0;
+    padding-left: 0;
+}
+.product-banners-carousel {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+}
+.product-banners-carousel .item img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+@media (max-width: 767px) {
+    .product-banners-section {
+        padding: 0;
+    }
+}
+@media (min-width: 1200px) {
+    body .container {
+        width: calc(100% - clamp(40px, 5vw, 96px));
+        max-width: 1680px;
+    }
+    .home-header-section .main-header {
+        padding-left: clamp(32px, 5vw, 72px);
+        padding-right: clamp(32px, 5vw, 72px);
+    }
+    .home-header-section .main-header .navbar-collapse {
+        position: relative;
+        min-height: 57px;
+    }
+    .home-header-section .main-header .navbar-collapse > .navbar-nav {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+    }
+    .home-header-section .main-header .navbar-collapse > .btn-talk {
+        position: absolute;
+        top: 0;
+        right: 0;
+    }
+    .home-header-section .home-banner-section {
+        padding-left: clamp(32px, 5vw, 72px);
+    }
+}
+@media (min-width: 1200px) and (max-width: 1359px) {
+    .home-header-section .main-header .navbar-collapse > .navbar-nav > li {
+        margin-left: 6px;
+        margin-right: 6px;
+    }
+}
+.footer-section {
+    background: #f5f7fb;
+}
+.footer-section .foot-text,
+.footer-section .support-footer .footer-time,
+.footer-section .footer-list .icon-list-box1 .footer-link-auto {
+    color: #344054;
+}
+.footer-section h5,
+.footer-section .support-footer .footer-days {
+    color: #15203a;
+}
+.footer-section .social-icons ul li .social-networks {
+    color: #001489;
+    background: #e8edf7;
+}
+@media (min-width: 1200px) {
+    .footer-outer-margin figure img {
+        display: block;
+    }
+}
+.footer-section .footer-car figure {
+    position: absolute;
+    left: 0;
+    right: auto;
+    bottom: -88px;
+    width: 805px;
+    height: 652px;
+    margin: 0;
+    line-height: 0;
+    z-index: 2;
+}
+.footer-section .footer-car img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: left center;
+}
+@media (max-width: 1950px) {
+    .footer-section .footer-car figure {
+        left: -79px;
+    }
+}
+@media (max-width: 1650px) {
+    .footer-section .footer-car figure {
+        left: -113px;
+    }
+}
+@media (max-width: 1550px) {
+    .footer-section .footer-car figure {
+        left: -52px;
+        width: 614px;
+        height: 614px;
+    }
+}
+@media (max-width: 1440px) {
+    .footer-section .footer-car figure {
+        width: 594px;
+        height: 594px;
+    }
+}
+@media (max-width: 1350px) {
+    .footer-section .footer-car figure {
+        left: -69px;
+        width: 550px;
+        height: 550px;
+    }
+}
+@media (min-width: 1200px) and (max-width: 1650px) {
+    .footer-section .footer-car figure {
+        transform: translateX(-6vw);
+    }
+}
+@media (max-width: 1199px) {
+    .footer-section .footer-car figure {
+        position: relative;
+        left: auto;
+        right: auto;
+        bottom: auto;
+        display: block;
+        width: clamp(180px, 25vw, 240px);
+        height: auto;
+        margin: 0 auto 0 16px;
+        z-index: auto;
+    }
+    .footer-section .footer-car img {
+        height: auto;
+    }
+}
+@media (max-width: 767px) {
+    .footer-section .footer-car figure {
+        width: clamp(110px, 35vw, 150px);
+    }
+}
+.footer-section > .container {
+    position: relative;
+    z-index: 3;
+}
+</style>
+</head>
+<body>
+    <!-- HEADER-SECTION -->
+    <div class="home-header-section">
+        <header class="header">
+            <div class="main-header">
+                <div class="container-fluid">
+                    <nav class="navbar navbar-expand-lg navbar-light p-0">
+                            <button class="navbar-toggler collapsed" type="button" data-toggle="collapse"
+                            data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                            aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                            <span class="navbar-toggler-icon"></span>
+                            <span class="navbar-toggler-icon"></span>
+                            </button>
+                                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                                    <ul class="navbar-nav mr-0">
+                                        <li class="nav-item active">
+                                            <a class="nav-link text-decoration-none navbar-text-color home-margin-top" href="index.html">Inicio<span class="sr-only">(current)</span></a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link text-decoration-none navbar-text-color" href="aboutus.html">Nosotros</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link text-decoration-none navbar-text-color" href="services.html">Servicios</a>
+                                        </li>
+                                        <li class="nav-item dropdown sancare-li-color show">
+                                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown2" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">Páginas</a>
+                                            <div class="dropdown-menu autorix-drop-down">
+                                                <ul class="list-unstyled">
+                                                    <li class="nav-item"> <a class="dropdown-item nav-link" href="projects.html">Proyectos</a></li>
+                                                    <li class="nav-item"> <a class="dropdown-item nav-link" href="cart.html">Carrito</a></li>
+                                                    <li class="nav-item"> <a class="dropdown-item nav-link" href="checkout.html">Finalizar compra</a></li>
+                                                </ul>
+                                            </div>
+                                        </li>
+                                        <li class="nav-item navbar-text-color"><a class="nav-link text-decoration-none contact-us-margin navbar-text-color" href="our-team.html">Equipo</a></li>
+                                        <li class="nav-item navbar-text-color"><a class="nav-link text-decoration-none contact-us-margin navbar-text-color" href="shop.html">Tienda</a></li>
+                                        <li class="nav-item navbar-text-color"><a class="nav-link text-decoration-none contact-us-margin navbar-text-color" href="contact.html">Contacto</a></li>
+                                    </ul>
+                                    <div class="btn-talk ml-auto">
+                                        <ul class="m-0 p-0">
+                                            <li class="list-unstyled d-lg-inline-block"><a class="nav-link contact" href="contact.html">Solicitar Cotización<i class="fa-solid fa-arrow-right"></i></a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                    </nav>
+                </div>
+            </div>
+        </header>
+        <!-- BANNER-SECTION -->
+        <div class="home-banner-section overflow-hidden">
+            <div class="banner-img-outer">
+                <figure class="banner-img mb-0 wow slideInRight left_icon" data-aos="fade-right">
+                    <img class="img-fluid banner-img-width" src="assets/images/autorix-banner-img.png" alt="" >
+                 </figure>
+            </div>
+            <div class="banner-container-box" data-aos="flip-up">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-lg-6 col-md-12 col-sm-12 mb-md-0 mb-4 text-md-left text-center">
+                            <div class="social-icons position-relative" data-aos="zoom-out-left">
+                                <ul class="list-unstyled position-absolute">
+                                    <li><a class="text-decoration-none" href="#"><i class="fa-regular fa-horizontal-rule"></i></a></li>
+                                    <li><a href="" class="text-decoration-none"><i class="fa-brands fa-facebook-f social-networks"></i></a></li>
+                                    <li><a href="" class="text-decoration-none"><i class="fa-brands fa-twitter social-networks"></i></a></li>
+                                    <li><a href="" class="text-decoration-none"><i class="fa-brands fa-linkedin-in social-networks"></i></a></li>
+                                </ul>
+                            </div>
+                            <!-- <div class="home-banner-text">
+                                <h6 class="text-white autorix-text">Contamos con profesionales especializados</h6>
+                                <h1 class="text-white">SOLUCIONES PARA TU NEGOCIO</h1>
+                                <p class="text-white banner-paragraph">
+                                    Autopartes, lubricantes y químicos con soporte integral y logística consolidada.</p>
+                                <div class="banner-btn discover-btn-banner" data-aos="zoom-out-left">
+                                    <a href="services.html" class="text-decoration-none">Nuestros Servicios <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div> -->
+
+                            <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                                <ol class="carousel-indicators">
+                                  <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                                  <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                                  <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                                </ol>
+                                <div class="carousel-inner">
+                                  <div class="carousel-item active">
+                                    <div class="home-banner-text">
+                                        <h6 class="text-white autorix-text">Más de 12 años de experiencia en el mercado</h6>
+                                        <h1 class="text-white">SOMOS FABRICANTES PARA PROVEEDORES Y MAYORISTAS</h1>
+                                        <p class="text-white banner-paragraph">
+                                            Fabricamos autopartes, lubricantes y químicos para proveedores y mayoristas, con abastecimiento y soporte comercial.</p>
+                                        <div class="banner-btn discover-btn-banner" data-aos="zoom-out-left">
+                                            <a href="services.html" class="text-decoration-none">Nuestros Productos <i class="fa-solid fa-arrow-right"></i></a>
+                                        </div>
+                                    </div>
+                                  </div>
+                                  <div class="carousel-item">
+                                     <div class="home-banner-text">
+                                        <h6 class="text-white autorix-text">Soluciones integrales para tu negocio</h6>
+                                        <h1 class="text-white">TODO EN UN SOLO CENTRO LOGÍSTICO</h1>
+                                        <p class="text-white banner-paragraph">
+                                            Somos un grupo de fabricantes especializados en autopartes, carrocería, lubricantes, aditivos y químicos para proveedores y mayoristas.</p>
+                                        <div class="banner-btn discover-btn-banner" data-aos="zoom-out-left">
+                                            <a href="services.html" class="text-decoration-none">Conocer Más <i class="fa-solid fa-arrow-right"></i></a>
+                                        </div>
+                                    </div>
+                                  </div>
+                                  <div class="carousel-item">
+                                    <div class="home-banner-text">
+                                        <h6 class="text-white autorix-text">Experiencia y calidad garantizada</h6>
+                                        <h1 class="text-white">AHORRÁ EN FLETES Y LOGÍSTICA</h1>
+                                        <p class="text-white banner-paragraph">
+                                            Consolidamos tus compras para que obtengas todo lo que necesitás en un solo lugar, ahorrando tiempo y dinero.</p>
+                                        <div class="banner-btn discover-btn-banner" data-aos="zoom-out-left">
+                                            <a href="services.html" class="text-decoration-none">Solicitar Cotización<i class="fa-solid fa-arrow-right"></i></a>
+                                        </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <!-- <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                  <span class="sr-only">Previous</span>
+                                </a>
+                                <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                  <span class="sr-only">Next</span>
+                                </a> -->
+                              </div>
+
+                
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+   
+    <!-- WhyCHooseUs_SECTION -->
+    <section class="whychoose-section overflow-hidden position-relative">
+        <svg class="whychoose-svg-sprite" aria-hidden="true" focusable="false">
+            <symbol id="why-icon-experience" viewBox="0 0 64 64">
+                <circle cx="32" cy="25" r="13"></circle>
+                <path d="m23 35-3 19 12-7 12 7-3-19"></path>
+                <path d="m32 17 2.5 5 5.5.8-4 3.8 1 5.5-5-2.7-5 2.7 1-5.5-4-3.8 5.5-.8z"></path>
+            </symbol>
+            <symbol id="why-icon-manufacturers" viewBox="0 0 64 64">
+                <path d="M9 53V30l15 9V27l15 12V17h16v36z"></path>
+                <path d="M44 17V9h9v8M18 46h4m9 0h4m9 0h4"></path>
+            </symbol>
+            <symbol id="why-icon-logistics" viewBox="0 0 64 64">
+                <path d="m8 28 24-15 24 15v26H8z"></path>
+                <path d="M20 54V38h24v16M15 29h34M27 29v4m10-4v4"></path>
+            </symbol>
+            <symbol id="why-icon-support" viewBox="0 0 64 64">
+                <circle cx="32" cy="20" r="9"></circle>
+                <path d="M15 52c1.5-9 8-14 17-14s15.5 5 17 14M10 29v6a5 5 0 0 0 5 5h2V24h-2a5 5 0 0 0-5 5zm44 0v6a5 5 0 0 1-5 5h-2V24h2a5 5 0 0 1 5 5z"></path>
+            </symbol>
+            <symbol id="why-icon-stock" viewBox="0 0 64 64">
+                <path d="m8 23 14-8 14 8-14 8zM8 23v17l14 8 14-8V23M22 31v17"></path>
+                <path d="m28 17 14-8 14 8-14 8M42 25v17l14-8V17"></path>
+            </symbol>
+            <symbol id="why-icon-consolidated" viewBox="0 0 64 64">
+                <path d="M10 14h7l6 26h26l6-19H20M24 31h24m-16-8v16"></path>
+                <circle cx="26" cy="49" r="3"></circle>
+                <circle cx="46" cy="49" r="3"></circle>
+            </symbol>
+            <symbol id="why-icon-presentation" viewBox="0 0 64 64">
+                <path d="M10 26h44v8H10zM14 34v20h36V34M32 26v28"></path>
+                <path d="M32 26c-9 0-14-2-14-8 0-7 12-6 14 8zm0 0c9 0 14-2 14-8 0-7-12-6-14 8z"></path>
+            </symbol>
+            <symbol id="why-icon-variety" viewBox="0 0 64 64">
+                <rect x="10" y="10" width="18" height="18" rx="3"></rect>
+                <rect x="36" y="10" width="18" height="18" rx="3"></rect>
+                <rect x="10" y="36" width="18" height="18" rx="3"></rect>
+                <rect x="36" y="36" width="18" height="18" rx="3"></rect>
+            </symbol>
+        </svg>
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="whychoose-title text-center" data-aos="fade-zoom-in">Por qué elegirnos</h2>
+                    <p class="whychoose-description text-center">Calidad, experiencia y compromiso que nos distinguen como tu aliado en autopartes.</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div class="whychoose-carousel owl-carousel owl-theme">
+                        <div class="item"><div class="blogs-section text-center">
+                            <div class="images-blog"><figure class="mb-0"><img class="img-fluid" src="./assets/images/12-años.webp" alt="Experiencia comprobada"></figure></div>
+                            <h5 class="blogs-h5"><span class="whychoose-icon-badge"><svg class="whychoose-icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#why-icon-experience"></use></svg></span><span>Experiencia Comprobada</span></h5>
+                            <p class="blogs-p">Más de 12 años brindando soporte a mayoristas especializados en autopartes, lubricantes y químicos.</p>
+                            <div class="read-more"><a href="aboutus.html" class="text-decoration-none">leer más <i class="fa-solid fa-arrow-right"></i></a></div>
+                        </div></div>
+                        <div class="item"><div class="blogs-section text-center">
+                            <div class="images-blog"><figure class="mb-0"><img class="img-fluid" src="./assets/images/fabricantes-solidos.webp" alt="Fabricantes sólidos"></figure></div>
+                            <h5 class="blogs-h5"><span class="whychoose-icon-badge"><svg class="whychoose-icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#why-icon-manufacturers"></use></svg></span><span>Fabricantes Sólidos</span></h5>
+                            <p class="blogs-p">Contamos con un grupo de fabricantes confiables en áreas especializadas de autopartes, carrocería y lubricantes.</p>
+                            <div class="read-more"><a href="aboutus.html" class="text-decoration-none">leer más <i class="fa-solid fa-arrow-right"></i></a></div>
+                        </div></div>
+                        <div class="item"><div class="blogs-section text-center">
+                            <div class="images-blog"><figure class="mb-0"><img class="img-fluid" src="./assets/images/centro-logisticos.webp" alt="Centro logístico único"></figure></div>
+                            <h5 class="blogs-h5"><span class="whychoose-icon-badge"><svg class="whychoose-icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#why-icon-logistics"></use></svg></span><span>Centro Logístico Único</span></h5>
+                            <p class="blogs-p">Consolidá tus compras en un solo lugar y ahorrá en fletes internos y tiempos de entrega.</p>
+                            <div class="read-more"><a href="aboutus.html" class="text-decoration-none">leer más <i class="fa-solid fa-arrow-right"></i></a></div>
+                        </div></div>
+                        <div class="item"><div class="blogs-section text-center">
+                            <div class="images-blog"><figure class="mb-0"><img class="img-fluid" src="./assets/images/4-atencion-personalizada.png" alt="Atención personalizada"></figure></div>
+                            <h5 class="blogs-h5"><span class="whychoose-icon-badge"><svg class="whychoose-icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#why-icon-support"></use></svg></span><span>Atención Personalizada</span></h5>
+                            <p class="blogs-p">Asesoramiento especializado para ayudarte a encontrar los productos adecuados para tu negocio.</p>
+                            <div class="read-more"><a href="aboutus.html" class="text-decoration-none">leer más <i class="fa-solid fa-arrow-right"></i></a></div>
+                        </div></div>
+                        <div class="item"><div class="blogs-section text-center">
+                            <div class="images-blog"><figure class="mb-0"><img class="img-fluid" src="./assets/images/6-stock-permanente.png" alt="Stock permanente"></figure></div>
+                            <h5 class="blogs-h5"><span class="whychoose-icon-badge"><svg class="whychoose-icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#why-icon-stock"></use></svg></span><span>Stock Permanente</span></h5>
+                            <p class="blogs-p">Disponibilidad de productos clave para acompañar la operación de nuestros clientes mayoristas.</p>
+                            <div class="read-more"><a href="services.html" class="text-decoration-none">leer más <i class="fa-solid fa-arrow-right"></i></a></div>
+                        </div></div>
+                        <div class="item"><div class="blogs-section text-center">
+                            <div class="images-blog"><figure class="mb-0"><img class="img-fluid" src="./assets/images/5-compras-consolidadas.png" alt="Compras consolidadas"></figure></div>
+                            <h5 class="blogs-h5"><span class="whychoose-icon-badge"><svg class="whychoose-icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#why-icon-consolidated"></use></svg></span><span>Compras Consolidadas</span></h5>
+                            <p class="blogs-p">Unificá tus pedidos en un solo centro logístico para simplificar compras y reducir costos.</p>
+                            <div class="read-more"><a href="contact.html" class="text-decoration-none">leer más <i class="fa-solid fa-arrow-right"></i></a></div>
+                        </div></div>
+                        <div class="item"><div class="blogs-section text-center">
+                            <div class="images-blog"><figure class="mb-0"><img class="img-fluid" src="./assets/images/2-presentacion-cuidada-profesional.png" alt="Presentación profesional"></figure></div>
+                            <h5 class="blogs-h5"><span class="whychoose-icon-badge"><svg class="whychoose-icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#why-icon-presentation"></use></svg></span><span>Presentación Profesional</span></h5>
+                            <p class="blogs-p">Productos con presentación cuidada y profesional para respaldar una imagen comercial sólida.</p>
+                            <div class="read-more"><a href="aboutus.html" class="text-decoration-none">leer más <i class="fa-solid fa-arrow-right"></i></a></div>
+                        </div></div>
+                        <div class="item"><div class="blogs-section text-center">
+                            <div class="images-blog"><figure class="mb-0"><img class="img-fluid" src="./assets/images/3-amplia-variedad-de-productos.png" alt="Amplia variedad de productos"></figure></div>
+                            <h5 class="blogs-h5"><span class="whychoose-icon-badge"><svg class="whychoose-icon" viewBox="0 0 64 64" aria-hidden="true"><use href="#why-icon-variety"></use></svg></span><span>Amplia Variedad</span></h5>
+                            <p class="blogs-p">Amplio catálogo de autopartes, lubricantes, químicos y accesorios para cubrir múltiples necesidades.</p>
+                            <div class="read-more"><a href="services.html" class="text-decoration-none">leer más <i class="fa-solid fa-arrow-right"></i></a></div>
+                        </div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <figure class="position-absolute whychoseus-left-img left_icon"><img src="./assets/images/whychooseus-left-img.png" alt=""></figure>
+    </section>
+    <!-- ABOUT-US_SECTION -->
+    <section class="about-us-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-1 col-md-1 col-sm-12"></div>
+                <div class="col-lg-6 col-md-12 col-sm-12">
+                   <figure class="about-figure" data-aos="fade-down">
+                       <img src="./assets/images/quiene-somos.png" alt="Quiénes somos" class="about-center-img">
+                   </figure>
+                </div>
+                <div class="col-lg-5 col-md-12 col-sm-12">
+                  <div class="about-content">
+                    <h6 class="about-text" style="padding-left: 25px;"  data-aos="fade-up" data-aos-anchor-placement="top-bottom">Sobre Nosotros</h6>
+                    <h2>Comprometidos con la Calidad y el Servicio</h2>
+                        <p class="mb-2 about-padding">Somos una empresa con más de 12 años de experiencia comercial. Brindamos una experiencia plena de principio a fin para nuestros clientes mayoristas.</p>
+                        <p class="mb-4 about-padding">El Grupo Fernández le proporcionará todo lo que necesita en un solo lugar, con fabricantes especializados y un centro logístico eficiente.</p>
+                    <div class="row">
+                        <div class="col-lg-6 col-md-6 col-sm-6 mb-4">
+                           <div class="about-content-box">
+                               <div class="mb-0 about-span-box"><span class="counter">8</span><span>K</span><span class="about-plus">+</span></div>
+                               <p class="mb-0">Clientes Satisfechos</p>
+                           </div>
+                        </div>
+                        <div class="col-lg-6 col-md-6 col-sm-6 mb-4">
+                            <div class="about-content-box box-margin-left">
+                                <div  class="mb-0 about-span-box"><span class="counter">22</span><span class="about-plus">+</span></div>
+                                <p class="mb-0">Productos en Stock</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-lg-6 col-md-6 col-sm-6 mb-4">
+                           <div class="about-content-box">
+                               <div class="mb-0 about-span-box"><span class="counter">50</span><span class="about-plus">+</span></div>
+                               <p class="mb-0">Años en el Mercado</p>
+                           </div>
+                        </div>
+                        <div class="col-lg-6 col-md-6 col-sm-6">
+                            <div class="about-content-box box-margin-left">
+                                <div class="mb-0 about-span-box"><span class="counter">99</span><span class="about-plus">%</span></div>
+                                <p class="mb-0">Proyectos completados</p>
+                            </div>
+                        </div>
+                    </div>
+                  </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Our-services-SECTION -->
+    <section class="our-services-section overflow-hidden">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h6 class="autorix-text text-center">Nuestras Categorías</h6>
+                    <h2 class="text-center"  data-aos="fade-zoom-in">Soluciones Integrales para Empresas y Mayoristas</h2>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-6">
+                    <div class="our-services-outer our-services-outer1 our-services-left-img">
+                        <figure class="our-services-figure mb-0"  data-aos="flip-left">
+                            <img src="./assets/images/our-services-img1.png" alt="" class="img-fluid">
+                        </figure>
+                        <div class="our-services-content">
+                            <h5>AUTOPARTES</h5>
+                            <p>Amplio catálogo de productos para diferentes marcas y modelos con stock permanente</p>
+                           <a href="aboutus.html">Leer más</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-6">
+                    <div class="our-services-outer">
+                        <figure class="our-services-figure mb-0"  data-aos="flip-left">
+                            <img src="./assets/images/our-services-img2.png" alt="" class="img-fluid">
+                        </figure>
+                        <div class="our-services-content">
+                            <h5>LUBRICANTES</h5>
+                            <p class="our-services-center-box">Amplio catálogo de productos para diferentes marcas y modelos con stock permanente</p>
+                           <a href="aboutus.html">Leer más</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-6">
+                    <div class="our-services-outer our-services-outer1 our-services-right-img">
+                        <figure class="our-services-figure mb-0"  data-aos="flip-left">
+                            <img src="./assets/images/our-services-img3.png" alt="" class="img-fluid">
+                        </figure>
+                        <div class="our-services-content">
+                            <h5>QUÍMICOS Y ADITIVOS</h5>
+                            <p>Amplio catálogo de productos para diferentes marcas y modelos with stock permanente</p>
+                           <a href="aboutus.html">Leer más</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="our-services-outer">
+                        <figure class="our-services-figure mb-0" data-aos="flip-left">
+                            <img src="./assets/images/our-services-img4.png" alt="" class="img-fluid">
+                        </figure>
+                        <div class="our-services-content">
+                            <h5>CARROCERÍA</h5>
+                            <p class="paragraph2">Amplio catálogo de productos para diferentes marcas y modelos con stock permanente</p>
+                           <a href="aboutus.html">Leer más</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-4 col-sm-4 d-md-block d-none">
+                    <div class="our-services-outer position-relative" data-aos="fade-down-left">
+                        <figure class="our-services-car-img mb-0 left_icon">
+                            <img src="./assets/images/our-services-img5.png" alt="">
+                        </figure>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="our-services-outer">
+                        <figure class="our-services-figure mb-0"  data-aos="flip-left">
+                            <img src="./assets/images/our-services-img6.png" alt="" class="img-fluid">
+                        </figure>
+                        <div class="our-services-content steering-margin-bottom">
+                            <h5>CENTRO LOGÍSTICO</h5>
+                            <p class="paragraph2">Amplio catálogo de productos para diferentes marcas y modelos con stock permanente</p>
+                           <a href="aboutus.html">Leer más</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="banner-btn discover-btn-banner text-center">
+                <a href="services.html" class="text-decoration-none">Ver Portafolio <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            </div>
+            
+    </section>
+    <!--OUR-WORK-Section -->
+    <section class="our-work-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h6 class="autorix-text text-center">Nuestros Productos</h6>
+                    <h2 class="text-center aos-init aos-animate" data-aos="fade-zoom-in">Autopartes para tu negocio</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="owl-carousel owl-theme">
+                    <div class="item">
+                        <div class="case_studies_image case-img-margin">
+                            <figure class="mb-0"><img src="./assets/images/productos/triceta.png" alt="Triceta" class="img-fluid"></figure>
+                            <div class="case_studies_box">
+                                <h5 class="case-studies-title">Autopartes</h5>
+                                <h5 class="case-studies-descp">Triceta</h5>
+                                <div class="box-arrow">
+                                    <a href="./projects.html"><i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="case_studies_image case-img-margin2">
+                            <figure class="mb-0"><img src="./assets/images/productos/junta_homocinetica.png" alt="Junta homocinética" class="img-fluid"></figure>
+                            <div class="case_studies_box">
+                                <h5 class="case-studies-title">Autopartes</h5>
+                                <h5 class="case-studies-descp">Junta homocinética</h5>
+                                <div class="box-arrow">
+                                    <a href="./projects.html"><i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="case_studies_image">
+                            <figure class="mb-0"><img src="./assets/images/productos/fuelle_homocinetica.png" alt="Fuelle homocinético" class="img-fluid"></figure>
+                            <div class="case_studies_box">
+                                <h5 class="case-studies-title">Autopartes</h5>
+                                <h5 class="case-studies-descp">Fuelle homocinético</h5>
+                                <div class="box-arrow">
+                                    <a href="./projects.html"><i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="case_studies_image case-img-margin">
+                            <figure class="mb-0"><img src="./assets/images/productos/flecha_homocinetica.png" alt="Flecha homocinética" class="img-fluid"></figure>
+                            <div class="case_studies_box">
+                                <h5 class="case-studies-title">Autopartes</h5>
+                                <h5 class="case-studies-descp">Flecha homocinética</h5>
+                                <div class="box-arrow">
+                                    <a href="./projects.html"><i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="case_studies_image case-img-margin2">
+                            <figure class="mb-0"><img src="./assets/images/productos/cremallera_de_direccion.png" alt="Cremallera de dirección" class="img-fluid"></figure>
+                            <div class="case_studies_box">
+                                <h5 class="case-studies-title">Autopartes</h5>
+                                <h5 class="case-studies-descp">Cremallera de dirección</h5>
+                                <div class="box-arrow">
+                                    <a href="./projects.html"><i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="case_studies_image">
+                            <figure class="mb-0"><img src="./assets/images/productos/brazo_de_direccion.png" alt="Brazo de dirección" class="img-fluid"></figure>
+                            <div class="case_studies_box">
+                                <h5 class="case-studies-title">Autopartes</h5>
+                                <h5 class="case-studies-descp">Brazo de dirección</h5>
+                                <div class="box-arrow">
+                                    <a href="./projects.html"><i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="case_studies_image case-img-margin">
+                            <figure class="mb-0"><img src="./assets/images/productos/bomba_de_direccion.png" alt="Bomba de dirección" class="img-fluid"></figure>
+                            <div class="case_studies_box">
+                                <h5 class="case-studies-title">Autopartes</h5>
+                                <h5 class="case-studies-descp">Bomba de dirección</h5>
+                                <div class="box-arrow">
+                                    <a href="./projects.html"><i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="product-banners-section" aria-label="Banners de productos">
+        <div class="container">
+            <div class="owl-carousel owl-theme product-banners-carousel">
+                <div class="item"><img src="./assets/images/banner/banner_01_envios_internacionales_625x260.png" alt="Envíos internacionales para mayoristas" class="img-fluid"></div>
+                <div class="item"><img src="./assets/images/banner/banner_02_autopartes_625x260.png" alt="Autopartes de calidad para mayoristas" class="img-fluid"></div>
+                <div class="item"><img src="./assets/images/banner/banner_03_carroceria_625x260.png" alt="Carrocería y repuestos" class="img-fluid"></div>
+                <div class="item"><img src="./assets/images/banner/banner_04_lubricantes_625x260.png" alt="Lubricantes para cada motor" class="img-fluid"></div>
+                <div class="item"><img src="./assets/images/banner/banner_05_aditivos_quimicos_625x260.png" alt="Aditivos y químicos para vehículos" class="img-fluid"></div>
+            </div>
+        </div>
+    </section>
+    <!-- Our-Mission-Section -->
+    <div class="mission-section overflow-hidden position-relative">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-3 col-lg-3 col-md-3 col-sm-3 d-xl-block d-none">
+                    <figure class="our-mission-figure-box"  data-aos="fade-left">
+                        <img src="./assets/images/nuesta-mision-imagen.png" alt="">
+                    </figure>
+                </div>
+                <div class="col-xl-4 col-lg-6 col-md-6 col-sm-12">
+                    <div class="about-us-content" data-aos="fade-up">
+                        <h6 class="autorix-text" style="padding-left: 25px;">Nuestra Misión</h6>
+                        <h2  data-aos="fade-zoom-in">Tu Satisfacción es Nuestra Prioridad</h2>      
+                        <p class="our-mission-p1">Brindar soporte integral a mayoristas especializados, proporcionando productos de calidad con la mejor relación precio-valor del mercado.</p> 
+                        <p class="our-mission-p2">Consolidamos las compras en un único centro logístico para ofrecerte más rapidez y ahorro.</p>
+                        <ul class="list-unstyled list-margin-bottom">
+                            <li class="d-inline-block mb-lg-0 mb-3"><i class="fa-solid fa-check ml-0"></i><span class="d-inline-block email-span text-decoration-none list-span">Atención Personalizada</span></li>
+                            <li class="d-inline-block user-li"><i class="fa-solid fa-check margin-left-checkk"></i><span class="d-inline-block user-span text-decoration-none list-span">Equipo Especializado</span></li>
+                        </ul>
+                        <ul class="list-unstyled left-section-margin-bottom">
+                            <li class="d-inline-block mb-lg-0 mb-3 mr-lg-1 smart-tools-li"><i class="fa-solid fa-check ml-0 last-li-form-section"></i><span class="d-inline-block email-span text-decoration-none list-span">Envíos Consolidados</span></li>
+                            <li class="d-inline-block user-li"><i class="fa-solid fa-check margin-left-checkk"></i><span class="d-inline-block user-span text-decoration-none list-span">Precios Competitivos</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-xl-5 col-lg-6 col-md-6 col-sm-12">
+                    <div class="mission-red-box" data-aos="fade-down">
+                        <h5>SOLICITAR COTIZACIÓN</h5>
+                        <form action="post">
+                            <div class="form-group contact-form-margin">
+                                <input type="text" class="form-control input-text" id="validationCustom01" placeholder="Nombre" required="" name="name">
+                            </div>
+                            <div class="form-group contact-form-margin">
+                                <input type="text" class="form-control input-text" id="validationCustom02" placeholder="Correo Electrónico" required="" name="email">
+                            </div>
+                            <div class="form-group contact-form-margin-car">
+                                <input type="text" class="form-control input-text" id="validationCustom03" placeholder="Producto o consulta" required="" name="carissue">
+                            </div>
+                        </form>
+                            <div class="banner-btn discover-btn-banner text-center" data-aos="fade-right">
+                                <a href="aboutus.html" class="text-decoration-none">Enviar Ahora <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                    </div>
+                </div>
+                <figure class="our-mission-right left_icon">
+                    <img src="./assets/images/our-mission-right-img.png" alt="">
+                </figure>
+            </div>
+        </div>
+    </div>
+    <!-- OFFER-SECTION -->
+    <section class="offer-section overflow-hidden">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 col-md-12 col-sm-12">
+                    <div class="offer-content" data-aos="fade-up-left">
+                        <h6 class="offer-text" style="padding-left: 25px;"  data-aos="fade-up" data-aos-anchor-placement="top-bottom">Nuestra Propuesta</h6>
+                        <h2 class="discount-text">Ahorrá con Nuestro Servicio de Logística Consolidada</h2>
+                        <h2 class="offer-upto">Hasta <span class="percent-off">50% de descuento</span></h2>
+
+                        <div class="banner-btn discover-btn-banner text-center">
+                            <a href="aboutus.html" class="text-decoration-none">Solicitar Cotización <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- TEAMS-BANNER-SECTION -->
+    <section class="teams-banner-section" aria-label="Nuestro equipo">
+        <picture>
+            <source media="(max-width: 767px)" srcset="./assets/images/banner/banner_nuestro_equipo_mobile.png">
+            <img src="./assets/images/banner/banner_nuestro_equipo-version-pc.png" alt="Nuestro equipo de Grupo Fernández">
+        </picture>
+    </section>
+    <!-- CAROUSEL-SECTION -->
+    <section class="carousel-section overflow-hidden">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 col-md-12 col-sm-12">
+                    <div class="carousel-content position-relative" data-aos="fade-up-left">
+                     <div class="row">
+                        <div class="col-lg-5 col-md-5 col-sm-12">
+                            <div class="red-box" data-aos="fade-down-right">
+                            </div>
+                            <figure class="carousel-left-img-fig">
+                                <img src="./assets/images/imagen-reseña.png" alt="" class="img-fluid">
+                            </figure>
+                          </div>
+                          <div class="col-lg-7 col-md-7 col-sm-12">
+                            <div class="owl-carousel owl-theme">
+                                <div class="item">
+                                    <div class="carosel-text">
+                                        <figure class="carosel-img">
+                                            <img src="./assets/images/carosel-logo.png" alt="">
+                                        </figure>
+                                        <h5 class="carosel-p">”Grupo Fernández nos brinda una atención cercana y soluciones rápidas para abastecer nuestro negocio. El servicio de compras consolidadas resulta muy práctico.”</h5>
+                                            <ul class="list-unstyled carosel-ul">
+                                                <li><i class="fa-solid fa-star"></i></li>
+                                                <li><i class="fa-solid fa-star"></i></li>
+                                                <li><i class="fa-solid fa-star"></i></li>
+                                                <li><i class="fa-solid fa-star"></i></li>
+                                                <li><i class="fa-solid fa-star"></i></li>
+                                            </ul>
+                                            <div class="carosel-tiltes d-inline-block">
+                                                <h6>Cliente Mayorista</h6> <p class="ceo">Testimonio de ejemplo</p>
+                                            </div>
+                                    </div>
+                                </div>
+                                <div class="item">
+                                    <div class="carosel-text">
+                                        <figure class="carosel-img">
+                                            <img src="./assets/images/carosel-logo.png" alt="">
+                                        </figure>
+                                        <h5 class="carosel-p">”Encontramos variedad de productos, asesoramiento especializado y una logística que simplifica nuestras compras en un solo proveedor.”</h5>
+                                            <ul class="list-unstyled carosel-ul">
+                                                <li><i class="fa-solid fa-star"></i></li>
+                                                <li><i class="fa-solid fa-star"></i></li>
+                                                <li><i class="fa-solid fa-star"></i></li>
+                                                <li><i class="fa-solid fa-star"></i></li>
+                                                <li><i class="fa-solid fa-star"></i></li>
+                                            </ul>
+                                            <div class="carosel-tiltes d-inline-block">
+                                                <h6>Distribuidor Comercial</h6> <p class="ceo">Testimonio de ejemplo</p>
+                                            </div>
+                                    </div>
+                                </div>
+                            </div>        
+                        </div>  
+                    </div>
+                 </div>
+            </div>
+         </div>
+    </div>
+   </section>
+    <!-- Form-section -->
+    <section class="contact-us-form aos-init aos-animate" data-aos="fade-up-right">
+        <div class="container text-center">
+            <div class="col-12">
+                <h6 class="autorix-text text-center">Ponte en Contacto</h6>
+                <h2 class="text-center aos-init aos-animate" data-aos="fade-left">Envianos Tu Consulta</h2>
+            </div>
+            <form id="form_id" method="post" action="contact-form.php">
+                <div class="contact-us-wrapper">
+                    <div class="row">
+                        <div class="col-lg-4 col-md-4 col-sm-12">
+                            <div class="">
+                                <input type="text" name="name" class="form-control input-fill" placeholder="Nombre">
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-4 col-sm-12">
+                            <div class="">
+                                <input type="text" name="phone" class="form-control input-fill" placeholder="Teléfono">
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-4 col-sm-12">
+                            <div class="col-inner">
+                                <input type="tel" name="email" class="form-control input-fill" placeholder="Correo Electrónico">
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="row">
+                        <div class="col-lg-12 col-md-12 col-sm-12">
+                            <div class="col-inner-msg">
+                                <textarea name="comments" rows="3" placeholder="Mensaje" class="form-control border-none"></textarea>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-btn">
+                        <button type="submit" class="btn btn-primary">Enviar Ahora <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+            </form>
+
+        </div>
+    </section>
+    
+    <!-- Footer-Section -->
+    <div class="footer-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-3 col-lg-4 col-md-3 col-sm-6 d-xl-block d-none">
+                </div>
+                <div class="col-xl-3 col-lg-4 col-md-4 col-sm-6 col-12">
+                    <a class="footer-a pt-0" href="index.html"><figure class="navbar-brand-footer" data-aos="flip-left"><img src="./assets/images/autorix-logo.png" alt="" class="img-fluid"></figure></a>
+                    <p class="foot-text" data-aos="flip-left">Fabricantes de autopartes, lubricantes y químicos con más de 12 años de experiencia en el mercado.</p>
+                        <div class="social-icons aos-init aos-animate position-relative">
+                            <ul class="list-unstyled" data-aos="fade-down">
+                                <li><a href="" class="text-decoration-none"><i class="fa-brands fa-facebook-f social-networks"></i></a></li>
+                                <li><a href="" class="text-decoration-none"><i class="fa-brands fa-twitter social-networks"></i></a></li>
+                                <li><a href="" class="text-decoration-none"><i class="fa-brands fa-linkedin-in social-networks"></i></a></li>
+                            </ul>
+                        </div>
+                </div>
+                <div class="col-xl-3 col-lg-4 col-md-4 col-sm-12 d-md-block d-none">
+                    <ul class="list-unstyled support-footer" data-aos="flip-left">
+                        <li class="list-item footer-margin-left">
+                            <h5 class="footer-link footer-services-heading">
+                                Horarios de Atención
+                            </h5>
+                        </li>
+                        <li>
+                          <p class="footer-days">Lunes a Viernes</p>
+                          <p class="footer-time">12.00 – 14.45</p>
+                        </li>
+                        <li>
+                          <p class="footer-days">Sábados</p>
+                          <p class="footer-time">17.30 – 00.00</p>
+                        </li>
+                        <li>
+                          <p class="footer-days">Domingos</p>
+                          <p class="footer-time">17.30 – 00.00</p>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-xl-3 col-lg-4 col-md-4 col-sm-6 col-12 d-sm-block d-none">
+                    <div class="footer-list footer-link">
+                        <div class="icon-list-box1" data-aos="flip-left">
+                            <ul class="list-unstyled contact-us-ul">
+                                <li class="list-item pl-0">
+                                    <h5 class="footer-link footer-get-heading">
+                                        Contacto Info
+                                    </h5>
+                                </li>
+                                <li class="list-item"><a href="tel:+4733378901" class="text-decoration-none footer-link-auto">Teléfono a confirmar</a>
+                                <i class="fa fa-phone fa-icon footer-location3"></i>
+                                </li>
+                                <li class="list-item"><a href="mailto:contacto@ejemplo.com" class="text-decoration-none footer-link-auto">Correo a confirmar</a>
+                                <i class="fa fa-envelope fa-icon footer-location2"></i>
+                                </li>
+                                <li class="list-item"><a class="text-decoration-none footer-link-auto">Dirección a confirmar</a>
+                                <i class="fa-solid fa-location-dot footer-location"></i>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-car">
+            <figure class="left_icon">
+               <img src="./assets/images/footer-carro.png" alt="">
+            </figure>
+        </div>
+    </div>
+        <div class="footer-outer-margin">
+            <figure class="left_icon">
+               <img src="./assets/images/footer-left.png" alt="">
+            </figure>
+        </div>
+    <div class="footer-bar text-center">
+        <figure class="f-bar-left">
+            <img src="./assets/images/footer-bar-left.png" alt="">
+        </figure>
+        <div class="container">
+            <div class="row">
+               <div class="col-lg-12 col-md-12 col-sm-12">
+                <div class="footer-bar-content w-100 overflow-hidden">
+                    <p class="text-size-16 mb-0">
+                        Copyright 2025, Grupo Fernández. Todos los Derechos Reservados.
+                    </p>
+                </div>
+               </div>
+            </div>
+        </div>
+    </div>
+   
+
+    <script src="https://code.jquery.com/jquery-1.12.1.min.js"></script>
+    <script src="assets/js/animations.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/popper.min.js"></script>
+    <script src="assets/js/custom-script.js"></script>
+    <script src="assets/js/owl.carousel.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/text-animations.js"></script>
+    <script src="assets/js/carousel.js"></script>
+    <script src="assets/js/showhide.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/jquery.magnific-popup.js"></script>
+  
+
+
+</body>
+
+</html>
+
