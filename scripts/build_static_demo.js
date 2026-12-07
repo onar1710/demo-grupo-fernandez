@@ -82,7 +82,7 @@ async function main() {
   }
 
   await fs.writeFile(path.join(dist, page), html, "utf8");
-  const stylesheet = path.join(dist, "assets", "css", "style.css");
+  const stylesheet = path.join(dist, "assets", "css", "main.css");
   await fs.appendFile(
     stylesheet,
     "\n.demo-form-note {\n" +
