@@ -1,3 +1,78 @@
+.whatsapp-contact {
+  position: fixed;
+  inset-inline-end: 16px;
+  inset-block-end: 16px;
+  z-index: 998;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 18px 8px 8px;
+  border-radius: 999px;
+  background: #167c43;
+  color: #fff;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.22);
+  text-decoration: none;
+  transition: background-color 200ms ease, transform 200ms ease, box-shadow 200ms ease;
+
+  &:hover {
+    background: #116638;
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.26);
+  }
+
+  &:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+    box-shadow: 0 0 0 6px #167c43;
+  }
+
+  @media screen and (max-width: 991px) {
+    inset-inline-end: 24px;
+    inset-block-end: 24px;
+  }
+
+  @media screen and (max-width: 480px) {
+    padding: 7px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+.whatsapp-contact__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.16);
+  font-size: 27px;
+  line-height: 1;
+}
+
+.whatsapp-contact__text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+
+  small {
+    margin-top: 3px;
+    font-size: 11px;
+    font-weight: 500;
+  }
+
+  @media screen and (max-width: 480px) {
+    display: none;
+  }
+}
+
 /* ===================== Scroll to Top Start ================================= */
 .progress-wrap {
   position: fixed;
