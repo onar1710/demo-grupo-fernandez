@@ -1,0 +1,1767 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description"
+    content="AutoFix is a modern and fully responsive Car Repair & Auto Service HTML Template. Perfect for auto workshops, mechanics, garages, car servicing, and vehicle maintenance businesses. Clean design, easy customization, and fast performance.">
+  <meta name="keywords"
+    content="Car Repair HTML Template, Auto Service Template, Garage Website Template, Mechanic Website, Vehicle Repair, Auto Workshop HTML, Responsive Automotive Template">
+  <meta name="robots" content="INDEX,FOLLOW">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title>Autofx - Car Repair, Garage & Workshop HTML Template</title>
+  <!-- Favicon -->
+  <link rel="icon" href="assets/images/logo/favicon.png" type="image/png">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <!-- font awesome -->
+  <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+  <!-- aos -->
+  <link rel="stylesheet" href="assets/css/aos.css">
+  <!-- Swiper slider -->
+  <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+  <!-- magnific popup -->
+  <link rel="stylesheet" href="assets/css/magnific-popup.css">
+  <!-- Main css -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body class="">
+  <!-- ==================== Preloader Start ==================== -->
+  <div class="loader-mask">
+    <div class="loader-center d-flex flex-column align-items-center tw-gap-8">
+      <div class="">
+        <img src="assets/images/logo/logo.png" alt="Logo" class="logo-w-200-px">
+      </div>
+      <div class="loader">
+        <div></div>
+        <div></div>
+      </div>
+    </div>
+  </div>
+  <!-- ==================== Preloader End ==================== -->
+
+  <!-- ========================== Settings Panel start ==================================== -->
+<div
+  class="settings-panel position-fixed top-50 translate-middle-y tw-z-999 d-flex align-items-center"
+>
+  <button
+    type="button"
+    class="settings-button tw-w-12 tw-h-12 bg-main text-white hover-bg-main-800 tw-duration-100 d-flex justify-content-center align-items-center"
+  >
+    <i
+      class="fa-regular fa-gear setting-icon tw-text-2xl tw-leading-none animation-rotate tw-w-6 tw-h-6"
+    ></i>
+    <i
+      class="fa-solid fa-xmark close-icon tw-text-2xl tw-leading-none tw-w-6 tw-h-6"
+    ></i>
+  </button>
+
+  <div
+    class="settings-panel__content bg-white tw-px-6 tw-py-13 d-flex flex-column tw-gap-10 scroll-sm overflow-y-auto"
+  >
+    <div class="d-flex flex-column tw-gap-10">
+      <div class="">
+        <h6 class="settings-panel__title text-center tw-mb-6 text-uppercase">
+          Cursor
+        </h6>
+        <div class="settings-panel__buttons cursor__buttons d-flex tw-gap-4">
+          <button
+            type="button"
+            class="settings-panel__button cursor-animate bg-main-two hover-bg-main tw-duration-300 text-white tw-text-base tw-py-305 tw-px-3 fw-medium active-scale-094 flex-grow-1 active"
+          >
+            Animate
+          </button>
+          <button
+            type="button"
+            class="settings-panel__button cursor-default bg-main-two hover-bg-main tw-duration-300 text-white tw-text-base tw-py-305 tw-px-3 fw-medium active-scale-094 flex-grow-1"
+          >
+            Default
+          </button>
+        </div>
+      </div>
+      <div class="">
+        <h6 class="settings-panel__title text-center tw-mb-6 text-uppercase">
+          Direction
+        </h6>
+        <div class="settings-panel__buttons d-flex tw-gap-4">
+          <button
+            type="button"
+            class="settings-panel__button direction-ltr bg-main-two hover-bg-main tw-duration-300 text-white tw-text-base tw-py-305 tw-px-3 fw-medium active-scale-094 flex-grow-1 active"
+          >
+            LTR
+          </button>
+          <button
+            type="button"
+            class="settings-panel__button direction-rtl bg-main-two hover-bg-main tw-duration-300 text-white tw-text-base tw-py-305 tw-px-3 fw-medium active-scale-094 flex-grow-1"
+          >
+            RTL
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- ========================== Settings Panel end ==================================== -->
+
+
+  <!-- ==================== Overlay Start ==================== -->
+  <div class="overlay"></div>
+  <!-- ==================== Overlay End ==================== -->
+
+  <!-- ==================== Sidebar Overlay End ==================== -->
+  <div class="side-overlay"></div>
+  <!-- ==================== Sidebar Overlay End ==================== -->
+
+  <!-- Custom Toast Message start -->
+  <div id="toast-container"></div>
+  <!-- Custom Toast Message End -->
+
+  <!-- ==================== Scroll to Top End Here ==================== -->
+  <div class="progress-wrap cursor-big">
+    <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+      <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+    </svg>
+  </div>
+  <!-- ==================== Scroll to Top End Here ==================== -->
+
+  <!-- Custom Cursor Start -->
+  <div class="cursor"></div>
+  <span class="dot"></span>
+  <!-- Custom Cursor End -->
+
+  <!-- ==================== Search Popup Start Here ==================== -->
+  <div class="search-popup bg-white tw-py-17 tw-px-4 d-flex align-items-center justify-content-center bg-white">
+    <div class="container">
+      <div class="tw-pb-15">
+        <button type="button"
+          class="search-popup__close d-flex justify-content-center align-items-center text-white tw-text-2xl tw-w-16 tw-h-16 bg-main rounded-circle mx-auto hover-bg-main-two">
+          <i class="fa-regular fa-xmark"></i>
+        </button>
+      </div>
+      <form action="#" class="search-popup__form position-relative tw-pt-6">
+        <input type="search" class="search-popup__input text-black" placeholder="Search Here...">
+        <button type="submit"
+          class="tw-text-3xl tw-leading-none text-black position-absolute tw-end-0 top-50 translate-middle-y">
+          <i class="ph ph-magnifying-glass"></i>
+        </button>
+      </form>
+    </div>
+  </div>
+  <!-- ==================== Search Popup End Here ==================== -->
+
+  <!-- ==================== Mobile Menu Start Here ==================== -->
+<div class="mobile-menu d-lg-none d-block scroll-sm position-fixed bg-white tw-w-300-px tw-h-screen overflow-y-auto tw-z-99999 tw--translate-x-full tw-pb-68 ">
+
+    <button type="button" class="close-button position-absolute tw-end-0 top-0 tw-me-2 tw-mt-2 tw-w-8 tw-h-8 rounded-circle d-flex justify-content-center align-items-center text-neutral-900 bg-white hover-bg-neutral-900 hover-text-white tw-text-2xl"> 
+        <i class="fa-regular fa-xmark"></i>
+    </button>
+
+    <div class="mobile-menu__inner ">
+        <div class="tw-p-6 bg-main">
+            <a href="index.html" class="mobile-menu__logo">
+                <img src="assets/images/logo/logo-dark.png" alt="Logo">
+            </a>
+        </div>
+        <div class="mobile-menu__menu tw-p-6 ">
+            <!-- Nav menu Start -->
+<ul class="list-unstyled nav-menu d-lg-flex align-items-center nav-menu--mobile d-block">
+  <li class="nav-menu__item has-submenu text-uppercase activePage">
+    <a href="javascript:void(0)">Home</a>
+
+    <!-- mega menu start -->
+<div
+  class="mega-menu tw-p-6 tw-rounded-lg scroll-sm nav-submenu position-absolute tw-start-0 top-100 tw-w-max bg-white tw-rounded-md tw-duration-200 tw-z-99">
+  <div class="row g-4 row-cols-1 row-cols-lg-3 row-cols-xl-4">
+    <div class="col">
+      <div class="mega-menu-item group-item">
+        <div class="position-relative border border-neutral-200 tw-rounded-lg overflow-hidden">
+          <a href="index.html" class="d-block">
+            <img src="assets/images/thumbs/home-img1.png" alt="Home Page Image"
+              class="tw-h-320-px w-100 object-fit-cover object-top">
+          </a>
+          <div class="d-lg-flex d-none">
+            <div
+              class="mega-menu-item__overlay position-absolute top-0 tw-start-0 w-100 h-100 d-flex justify-content-center align-items-center tw-invisible opacity-0 group-hover-item-visible group-hover-item-opacity-1 tw-scale-08 group-hover-item-scale-1 tw-rounded-lg pointer-event-none">
+            </div>
+            <div
+              class="mega-menu-item__buttons position-absolute top-0 tw-start-0 w-100 h-100 d-flex justify-content-center align-items-center flex-column tw-gap-4 tw-invisible opacity-0 group-hover-item-visible group-hover-item-opacity-1">
+              <a href="index.html"
+                class="btn btn-main hover-style-two button--stroke active-scale-094 tw-duration-100 d-inline-flex align-items-center justify-content-center tw-gap-3 group active--translate-y-2 tw-py-3 button-shape shape-bg-black tw-tracking-2-percent text-uppercase text-lg-res fw-semibold"
+                data-block="button">
+                <span class="button__flair"></span>
+                <span class="button__label">Live Preview</span>
+                <span
+                  class="tw-w-9 tw-h-9 bg-white text-main tw-text-lg rounded-circle d-flex justify-content-center align-items-center position-relative tw-duration-500 group-hover-bg-main-two group-hover-text-white">
+                  <i class="fa-regular fa-arrow-right-long"></i>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="tw-mt-4 text-center">
+          <a href="index.html"
+            class="text-heading hover-text-main fw-semibold tw-text-md text-capitalize line-clamp-1">Home One</a>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="mega-menu-item group-item">
+        <div class="position-relative border border-neutral-200 tw-rounded-lg overflow-hidden">
+          <a href="index-2.html" class="d-block">
+            <img src="assets/images/thumbs/home-img2.png" alt="Home Page Image"
+              class="tw-h-320-px w-100 object-fit-cover object-top">
+          </a>
+          <div class="d-lg-flex d-none">
+            <div
+              class="mega-menu-item__overlay position-absolute top-0 tw-start-0 w-100 h-100 d-flex justify-content-center align-items-center tw-invisible opacity-0 group-hover-item-visible group-hover-item-opacity-1 tw-scale-08 group-hover-item-scale-1 tw-rounded-lg pointer-event-none">
+            </div>
+            <div
+              class="mega-menu-item__buttons position-absolute top-0 tw-start-0 w-100 h-100 d-flex justify-content-center align-items-center flex-column tw-gap-4 tw-invisible opacity-0 group-hover-item-visible group-hover-item-opacity-1">
+              <a href="index-2.html"
+                class="btn btn-main hover-style-two button--stroke active-scale-094 tw-duration-100 d-inline-flex align-items-center justify-content-center tw-gap-3 group active--translate-y-2 tw-py-3 button-shape shape-bg-black tw-tracking-2-percent text-uppercase text-lg-res fw-semibold"
+                data-block="button">
+                <span class="button__flair"></span>
+                <span class="button__label">Live Preview</span>
+                <span
+                  class="tw-w-9 tw-h-9 bg-white text-main tw-text-lg rounded-circle d-flex justify-content-center align-items-center position-relative tw-duration-500 group-hover-bg-main-two group-hover-text-white">
+                  <i class="fa-regular fa-arrow-right-long"></i>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="tw-mt-4 text-center">
+          <a href="index-2.html"
+            class="text-heading hover-text-main fw-semibold tw-text-md text-capitalize line-clamp-1">Home Two</a>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="mega-menu-item group-item">
+        <div class="position-relative border border-neutral-200 tw-rounded-lg overflow-hidden">
+          <a href="index-3.html" class="d-block">
+            <img src="assets/images/thumbs/home-img3.png" alt="Home Page Image"
+              class="tw-h-320-px w-100 object-fit-cover object-top">
+          </a>
+          <div class="d-lg-flex d-none">
+            <div
+              class="mega-menu-item__overlay position-absolute top-0 tw-start-0 w-100 h-100 d-flex justify-content-center align-items-center tw-invisible opacity-0 group-hover-item-visible group-hover-item-opacity-1 tw-scale-08 group-hover-item-scale-1 tw-rounded-lg pointer-event-none">
+            </div>
+            <div
+              class="mega-menu-item__buttons position-absolute top-0 tw-start-0 w-100 h-100 d-flex justify-content-center align-items-center flex-column tw-gap-4 tw-invisible opacity-0 group-hover-item-visible group-hover-item-opacity-1">
+              <a href="index-3.html"
+                class="btn btn-main hover-style-two button--stroke active-scale-094 tw-duration-100 d-inline-flex align-items-center justify-content-center tw-gap-3 group active--translate-y-2 tw-py-3 button-shape shape-bg-black tw-tracking-2-percent text-uppercase text-lg-res fw-semibold"
+                data-block="button">
+                <span class="button__flair"></span>
+                <span class="button__label">Live Preview</span>
+                <span
+                  class="tw-w-9 tw-h-9 bg-white text-main tw-text-lg rounded-circle d-flex justify-content-center align-items-center position-relative tw-duration-500 group-hover-bg-main-two group-hover-text-white">
+                  <i class="fa-regular fa-arrow-right-long"></i>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="tw-mt-4 text-center">
+          <a href="index-3.html"
+            class="text-heading hover-text-main fw-semibold tw-text-md text-capitalize line-clamp-1">Home Three</a>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="mega-menu-item group-item">
+        <div class="position-relative border border-neutral-200 tw-rounded-lg overflow-hidden">
+          <a href="index-4.html" class="d-block">
+            <img src="assets/images/thumbs/home-img4.png" alt="Home Page Image"
+              class="tw-h-320-px w-100 object-fit-cover object-top">
+          </a>
+          <div class="d-lg-flex d-none">
+            <div
+              class="mega-menu-item__overlay position-absolute top-0 tw-start-0 w-100 h-100 d-flex justify-content-center align-items-center tw-invisible opacity-0 group-hover-item-visible group-hover-item-opacity-1 tw-scale-08 group-hover-item-scale-1 tw-rounded-lg pointer-event-none">
+            </div>
+            <div
+              class="mega-menu-item__buttons position-absolute top-0 tw-start-0 w-100 h-100 d-flex justify-content-center align-items-center flex-column tw-gap-4 tw-invisible opacity-0 group-hover-item-visible group-hover-item-opacity-1">
+              <a href="index-4.html"
+                class="btn btn-main hover-style-two button--stroke active-scale-094 tw-duration-100 d-inline-flex align-items-center justify-content-center tw-gap-3 group active--translate-y-2 tw-py-3 button-shape shape-bg-black tw-tracking-2-percent text-uppercase text-lg-res fw-semibold"
+                data-block="button">
+                <span class="button__flair"></span>
+                <span class="button__label">Live Preview</span>
+                <span
+                  class="tw-w-9 tw-h-9 bg-white text-main tw-text-lg rounded-circle d-flex justify-content-center align-items-center position-relative tw-duration-500 group-hover-bg-main-two group-hover-text-white">
+                  <i class="fa-regular fa-arrow-right-long"></i>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="tw-mt-4 text-center">
+          <a href="index-4.html"
+            class="text-heading hover-text-main fw-semibold tw-text-md text-capitalize line-clamp-1">Home Four</a>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="mega-menu-item group-item">
+        <div class="position-relative border border-neutral-200 tw-rounded-lg overflow-hidden">
+          <a href="index-5.html" class="d-block">
+            <img src="assets/images/thumbs/home-img5.png" alt="Home Page Image"
+              class="tw-h-320-px w-100 object-fit-cover object-top">
+          </a>
+          <div class="d-lg-flex d-none">
+            <div
+              class="mega-menu-item__overlay position-absolute top-0 tw-start-0 w-100 h-100 d-flex justify-content-center align-items-center tw-invisible opacity-0 group-hover-item-visible group-hover-item-opacity-1 tw-scale-08 group-hover-item-scale-1 tw-rounded-lg pointer-event-none">
+            </div>
+            <div
+              class="mega-menu-item__buttons position-absolute top-0 tw-start-0 w-100 h-100 d-flex justify-content-center align-items-center flex-column tw-gap-4 tw-invisible opacity-0 group-hover-item-visible group-hover-item-opacity-1">
+              <a href="index-5.html"
+                class="btn btn-main hover-style-two button--stroke active-scale-094 tw-duration-100 d-inline-flex align-items-center justify-content-center tw-gap-3 group active--translate-y-2 tw-py-3 button-shape shape-bg-black tw-tracking-2-percent text-uppercase text-lg-res fw-semibold"
+                data-block="button">
+                <span class="button__flair"></span>
+                <span class="button__label">Live Preview</span>
+                <span
+                  class="tw-w-9 tw-h-9 bg-white text-main tw-text-lg rounded-circle d-flex justify-content-center align-items-center position-relative tw-duration-500 group-hover-bg-main-two group-hover-text-white">
+                  <i class="fa-regular fa-arrow-right-long"></i>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="tw-mt-4 text-center">
+          <a href="index-5.html"
+            class="text-heading hover-text-main fw-semibold tw-text-md text-capitalize line-clamp-1">Home Five</a>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="mega-menu-item group-item">
+        <div class="position-relative border border-neutral-200 tw-rounded-lg overflow-hidden">
+          <span class="d-block">
+            <img src="assets/images/thumbs/coming-soon-img.png" alt="Home Page Image"
+              class="tw-h-320-px w-100 object-fit-cover object-top">
+          </span>
+        </div>
+        <div class="tw-mt-4 text-center">
+          <span class="text-heading fw-semibold tw-text-md text-capitalize line-clamp-1">Home Six</span>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="mega-menu-item group-item">
+        <div class="position-relative border border-neutral-200 tw-rounded-lg overflow-hidden">
+          <span class="d-block">
+            <img src="assets/images/thumbs/coming-soon-img.png" alt="Home Page Image"
+              class="tw-h-320-px w-100 object-fit-cover object-top">
+          </span>
+        </div>
+        <div class="tw-mt-4 text-center">
+          <span class="text-heading fw-semibold tw-text-md text-capitalize line-clamp-1">Home Seven</span>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="mega-menu-item group-item">
+        <div class="position-relative border border-neutral-200 tw-rounded-lg overflow-hidden">
+          <span class="d-block">
+            <img src="assets/images/thumbs/coming-soon-img.png" alt="Home Page Image"
+              class="tw-h-320-px w-100 object-fit-cover object-top">
+          </span>
+        </div>
+        <div class="tw-mt-4 text-center">
+          <span class="text-heading fw-semibold tw-text-md text-capitalize line-clamp-1">Home Eight</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- mega menu end -->
+  </li>
+  <li class="nav-menu__item text-uppercase">
+    <a href="about.html">About</a>
+  </li>
+  <li class="nav-menu__item position-relative">
+    <a href="service.html">Servicios</a>
+  </li>
+
+  <li class="nav-menu__item has-submenu pages-menu text-uppercase">
+    <a href="javascript:void(0)">Pages</a>
+    <!-- mega menu start -->
+<div
+    class="mega-menu tw-p-6 tw-rounded-lg scroll-sm nav-submenu position-absolute tw-start-0 top-100 tw-w-max bg-white tw-rounded-md tw-duration-200 tw-z-99">
+    <div class="row g-4 row-cols-1 row-cols-lg-3 row-cols-xl-4">
+        <div class="col">
+            <div class="mega-menu-item group-item">
+                <span
+                    class="fw-bold text-uppercase text-heading d-block tw-pb-4 tw-mb-6 border-bottom border-neutral-300 tw-text-2xl font-heading border-bottom-black-main text-heading border-neutral-300">Homes</span>
+                <ul class="list-unstyled d-flex flex-column tw-gap-4">
+                    <li>
+                        <a href="index.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Home One
+                        </a>
+                    </li>
+                    <li>
+                        <a href="index-2.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Home Two
+                        </a>
+                    </li>
+                    <li>
+                        <a href="index-3.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Home Three
+                        </a>
+                    </li>
+                    <li>
+                        <a href="index-4.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Home Four
+                        </a>
+                    </li>
+                    <li>
+                        <a href="index-5.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Home Five
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="col">
+            <div class="mega-menu-item group-item">
+                <span
+                    class="fw-bold text-uppercase text-heading d-block tw-pb-4 tw-mb-6 border-bottom border-neutral-300 tw-text-2xl font-heading border-bottom-black-main text-heading border-neutral-300">Pages</span>
+                <ul class="list-unstyled d-flex flex-column tw-gap-4">
+                    <li>
+                        <a href="team.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Team
+                        </a>
+                    </li>
+                    <li>
+                        <a href="team-details.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Team Details
+                        </a>
+                    </li>
+                    <li>
+                        <a href="pricing-plan.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Pricing Plan
+                        </a>
+                    </li>
+                    <li>
+                        <a href="not-found.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Not Found
+                        </a>
+                    </li>
+                    <li>
+                        <a href="about.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            About Us
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="col">
+            <div class="mega-menu-item group-item">
+                <span
+                    class="fw-bold text-uppercase text-heading d-block tw-pb-4 tw-mb-6 border-bottom border-neutral-300 tw-text-2xl font-heading border-bottom-black-main text-heading border-neutral-300">Service Pages</span>
+                <ul class="list-unstyled d-flex flex-column tw-gap-4">
+                    <li>
+                        <a href="product.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Shop
+                        </a>
+                    </li>
+                    <li>
+                        <a href="product-details.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Shop Details
+                        </a>
+                    </li>
+                    <li>
+                        <a href="service.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Services
+                        </a>
+                    </li>
+                    <li>
+                        <a href="service-details.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Services Details
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="col">
+            <div class="mega-menu-item group-item">
+                <span
+                    class="fw-bold text-uppercase text-heading d-block tw-pb-4 tw-mb-6 border-bottom border-neutral-300 tw-text-2xl font-heading border-bottom-black-main text-heading border-neutral-300">Blog Pages</span>
+                <ul class="list-unstyled d-flex flex-column tw-gap-4">
+                    <li>
+                        <a href="blog.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Blog Standard
+                        </a>
+                    </li>
+                    <li>
+                        <a href="blog-details.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Blog Details
+                        </a>
+                    </li>
+                    <li>
+                        <a href="contact.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Contact
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- mega menu end -->
+  </li>
+
+  <li class="nav-menu__item has-submenu position-relative">
+    <a href="javascript:void(0)">Shop</a>
+    <ul
+      class="nav-submenu scroll-sm position-absolute tw-start-0 top-100 tw-w-max bg-white tw-rounded-md overflow-hidden tw-p-2 tw-duration-200 tw-z-99 list-unstyled">
+      <li class="nav-submenu__item d-block tw-rounded tw-duration-200 position-relative">
+        <a href="product.html"
+          class="nav-submenu__link hover-bg-neutral-200 text-heading fw-semibold w-100 text-uppercase d-block tw-py-2 tw-px-305 tw-rounded">
+          Shop
+        </a>
+      </li>
+      <li class="nav-submenu__item d-block tw-rounded tw-duration-200 position-relative">
+        <a href="product-details.html"
+          class="nav-submenu__link hover-bg-neutral-200 text-heading fw-semibold w-100 text-uppercase d-block tw-py-2 tw-px-305 tw-rounded">Shop
+          Details</a>
+      </li>
+    </ul>
+  </li>
+  <li class="nav-menu__item position-relative">
+    <a href="blog.html">Blog</a>
+  </li>
+  <li class="nav-menu__item text-uppercase">
+    <a href="contact.html">Contact</a>
+  </li>
+</ul>
+<!-- Nav menu End  -->
+        </div>
+    </div>
+</div>
+<!-- ==================== Mobile Menu End Here ==================== -->
+
+<!-- ========================== Top Header start ================================== -->
+<div class="top-header bg-main-two overflow-hidden d-md-block d-none tw-z-99">
+    <div class="container max-w-1610-px">
+        <div class="d-flex justify-content-between">
+            <div class="d-flex align-items-center tw-gap-5">
+                <div class="d-flex align-items-center tw-gap-205 group">
+                    <span class="text-white tw-text-xl d-flex group-hover-text-main tw-duration-200">
+                        <i class="fa-regular fa-phone-volume"></i>
+                    </span>
+                    <span class="text-white fw-bold tw-text-base text-capitalize">+9(00) 558 944</span>
+                </div>
+                <span class="tw-w-px tw-h-505 bg-neutral-600"></span>
+                <div class="d-flex align-items-center tw-gap-205 group">
+                    <span class="text-white tw-text-xl d-flex group-hover-text-main tw-duration-200">
+                        <i class="fa-regular fa-envelope"></i>
+                    </span>
+                    <span class="text-white fw-bold tw-text-base">example@email.com</span>
+                </div>
+            </div>
+            <div class="d-flex tw-gap-5 bg-main before-bg-end position-relative z-1 tw-ps-4 triangle-shape">
+                <div class="tw-py-405 d-flex align-items-center tw-gap-3">
+                    <span class="text-white fw-bold tw-text-base">
+                        <i class="fa-solid fa-clock"></i>
+                    </span>
+                    <span class="text-white fw-bold tw-text-base text-capitalize">mon - fri: 09.00 - 06:00</span>
+                </div>
+                <div class="d-flex tw-gap-05">
+                    <span class="tw-w-px h-100 bg-white-50"></span>
+                    <span class="tw-w-px h-100 bg-white-50"></span>
+                </div>
+                <div class="tw-py-405">
+                    <ul class="list-unstyled d-flex align-items-center tw-gap-4">
+                        <li>
+                            <a href="https://www.facebook.com" class="tw-text-base text-white hover-scale-20">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.linkedin.com" class="tw-text-base text-white hover-scale-20">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.youtube.com" class="tw-text-base text-white hover-scale-20">
+                                <i class="fa-brands fa-youtube"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.vimeo.com" class="tw-text-base text-white hover-scale-20">
+                                <i class="fa-brands fa-vimeo-v"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- ========================== Top Header end ================================== -->
+
+<!-- ==================== Header Start Here ==================== -->
+<header class="header tw-transition-all tw-z-999 mobile-padding-0 bg-white">
+  <div class="container max-w-1610-px">
+    <nav class="d-flex justify-content-between position-relative">
+      <!-- Logo Start -->
+      <div class="black-curve-shape position-relative d-flex">
+        <div class="logo bg-main logo-bg-shape d-flex align-items-center justify-content-center">
+          <a href="index.html" class="link">
+            <img src="assets/images/logo/logo-dark.png" alt="Logo" class="logo-w-200-px">
+          </a>
+        </div>
+      </div>
+      <!-- Logo End  -->
+
+      <!-- Menu Start  -->
+      <div class="header-menu d-lg-block d-none">
+        <!-- Nav menu Start -->
+<ul class="list-unstyled nav-menu d-lg-flex align-items-center tw-gap-24-px">
+  <li class="nav-menu__item has-submenu text-uppercase activePage">
+    <a href="javascript:void(0)">Home</a>
+
+    <!-- mega menu start -->
+<div
+  class="mega-menu tw-p-6 tw-rounded-lg scroll-sm nav-submenu position-absolute tw-start-0 top-100 tw-w-max bg-white tw-rounded-md tw-duration-200 tw-z-99">
+  <div class="row g-4 row-cols-1 row-cols-lg-3 row-cols-xl-4">
+    <div class="col">
+      <div class="mega-menu-item group-item">
+        <div class="position-relative border border-neutral-200 tw-rounded-lg overflow-hidden">
+          <a href="index.html" class="d-block">
+            <img src="assets/images/thumbs/home-img1.png" alt="Home Page Image"
+              class="tw-h-320-px w-100 object-fit-cover object-top">
+          </a>
+          <div class="d-lg-flex d-none">
+            <div
+              class="mega-menu-item__overlay position-absolute top-0 tw-start-0 w-100 h-100 d-flex justify-content-center align-items-center tw-invisible opacity-0 group-hover-item-visible group-hover-item-opacity-1 tw-scale-08 group-hover-item-scale-1 tw-rounded-lg pointer-event-none">
+            </div>
+            <div
+              class="mega-menu-item__buttons position-absolute top-0 tw-start-0 w-100 h-100 d-flex justify-content-center align-items-center flex-column tw-gap-4 tw-invisible opacity-0 group-hover-item-visible group-hover-item-opacity-1">
+              <a href="index.html"
+                class="btn btn-main hover-style-two button--stroke active-scale-094 tw-duration-100 d-inline-flex align-items-center justify-content-center tw-gap-3 group active--translate-y-2 tw-py-3 button-shape shape-bg-black tw-tracking-2-percent text-uppercase text-lg-res fw-semibold"
+                data-block="button">
+                <span class="button__flair"></span>
+                <span class="button__label">Live Preview</span>
+                <span
+                  class="tw-w-9 tw-h-9 bg-white text-main tw-text-lg rounded-circle d-flex justify-content-center align-items-center position-relative tw-duration-500 group-hover-bg-main-two group-hover-text-white">
+                  <i class="fa-regular fa-arrow-right-long"></i>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="tw-mt-4 text-center">
+          <a href="index.html"
+            class="text-heading hover-text-main fw-semibold tw-text-md text-capitalize line-clamp-1">Home One</a>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="mega-menu-item group-item">
+        <div class="position-relative border border-neutral-200 tw-rounded-lg overflow-hidden">
+          <a href="index-2.html" class="d-block">
+            <img src="assets/images/thumbs/home-img2.png" alt="Home Page Image"
+              class="tw-h-320-px w-100 object-fit-cover object-top">
+          </a>
+          <div class="d-lg-flex d-none">
+            <div
+              class="mega-menu-item__overlay position-absolute top-0 tw-start-0 w-100 h-100 d-flex justify-content-center align-items-center tw-invisible opacity-0 group-hover-item-visible group-hover-item-opacity-1 tw-scale-08 group-hover-item-scale-1 tw-rounded-lg pointer-event-none">
+            </div>
+            <div
+              class="mega-menu-item__buttons position-absolute top-0 tw-start-0 w-100 h-100 d-flex justify-content-center align-items-center flex-column tw-gap-4 tw-invisible opacity-0 group-hover-item-visible group-hover-item-opacity-1">
+              <a href="index-2.html"
+                class="btn btn-main hover-style-two button--stroke active-scale-094 tw-duration-100 d-inline-flex align-items-center justify-content-center tw-gap-3 group active--translate-y-2 tw-py-3 button-shape shape-bg-black tw-tracking-2-percent text-uppercase text-lg-res fw-semibold"
+                data-block="button">
+                <span class="button__flair"></span>
+                <span class="button__label">Live Preview</span>
+                <span
+                  class="tw-w-9 tw-h-9 bg-white text-main tw-text-lg rounded-circle d-flex justify-content-center align-items-center position-relative tw-duration-500 group-hover-bg-main-two group-hover-text-white">
+                  <i class="fa-regular fa-arrow-right-long"></i>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="tw-mt-4 text-center">
+          <a href="index-2.html"
+            class="text-heading hover-text-main fw-semibold tw-text-md text-capitalize line-clamp-1">Home Two</a>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="mega-menu-item group-item">
+        <div class="position-relative border border-neutral-200 tw-rounded-lg overflow-hidden">
+          <a href="index-3.html" class="d-block">
+            <img src="assets/images/thumbs/home-img3.png" alt="Home Page Image"
+              class="tw-h-320-px w-100 object-fit-cover object-top">
+          </a>
+          <div class="d-lg-flex d-none">
+            <div
+              class="mega-menu-item__overlay position-absolute top-0 tw-start-0 w-100 h-100 d-flex justify-content-center align-items-center tw-invisible opacity-0 group-hover-item-visible group-hover-item-opacity-1 tw-scale-08 group-hover-item-scale-1 tw-rounded-lg pointer-event-none">
+            </div>
+            <div
+              class="mega-menu-item__buttons position-absolute top-0 tw-start-0 w-100 h-100 d-flex justify-content-center align-items-center flex-column tw-gap-4 tw-invisible opacity-0 group-hover-item-visible group-hover-item-opacity-1">
+              <a href="index-3.html"
+                class="btn btn-main hover-style-two button--stroke active-scale-094 tw-duration-100 d-inline-flex align-items-center justify-content-center tw-gap-3 group active--translate-y-2 tw-py-3 button-shape shape-bg-black tw-tracking-2-percent text-uppercase text-lg-res fw-semibold"
+                data-block="button">
+                <span class="button__flair"></span>
+                <span class="button__label">Live Preview</span>
+                <span
+                  class="tw-w-9 tw-h-9 bg-white text-main tw-text-lg rounded-circle d-flex justify-content-center align-items-center position-relative tw-duration-500 group-hover-bg-main-two group-hover-text-white">
+                  <i class="fa-regular fa-arrow-right-long"></i>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="tw-mt-4 text-center">
+          <a href="index-3.html"
+            class="text-heading hover-text-main fw-semibold tw-text-md text-capitalize line-clamp-1">Home Three</a>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="mega-menu-item group-item">
+        <div class="position-relative border border-neutral-200 tw-rounded-lg overflow-hidden">
+          <a href="index-4.html" class="d-block">
+            <img src="assets/images/thumbs/home-img4.png" alt="Home Page Image"
+              class="tw-h-320-px w-100 object-fit-cover object-top">
+          </a>
+          <div class="d-lg-flex d-none">
+            <div
+              class="mega-menu-item__overlay position-absolute top-0 tw-start-0 w-100 h-100 d-flex justify-content-center align-items-center tw-invisible opacity-0 group-hover-item-visible group-hover-item-opacity-1 tw-scale-08 group-hover-item-scale-1 tw-rounded-lg pointer-event-none">
+            </div>
+            <div
+              class="mega-menu-item__buttons position-absolute top-0 tw-start-0 w-100 h-100 d-flex justify-content-center align-items-center flex-column tw-gap-4 tw-invisible opacity-0 group-hover-item-visible group-hover-item-opacity-1">
+              <a href="index-4.html"
+                class="btn btn-main hover-style-two button--stroke active-scale-094 tw-duration-100 d-inline-flex align-items-center justify-content-center tw-gap-3 group active--translate-y-2 tw-py-3 button-shape shape-bg-black tw-tracking-2-percent text-uppercase text-lg-res fw-semibold"
+                data-block="button">
+                <span class="button__flair"></span>
+                <span class="button__label">Live Preview</span>
+                <span
+                  class="tw-w-9 tw-h-9 bg-white text-main tw-text-lg rounded-circle d-flex justify-content-center align-items-center position-relative tw-duration-500 group-hover-bg-main-two group-hover-text-white">
+                  <i class="fa-regular fa-arrow-right-long"></i>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="tw-mt-4 text-center">
+          <a href="index-4.html"
+            class="text-heading hover-text-main fw-semibold tw-text-md text-capitalize line-clamp-1">Home Four</a>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="mega-menu-item group-item">
+        <div class="position-relative border border-neutral-200 tw-rounded-lg overflow-hidden">
+          <a href="index-5.html" class="d-block">
+            <img src="assets/images/thumbs/home-img5.png" alt="Home Page Image"
+              class="tw-h-320-px w-100 object-fit-cover object-top">
+          </a>
+          <div class="d-lg-flex d-none">
+            <div
+              class="mega-menu-item__overlay position-absolute top-0 tw-start-0 w-100 h-100 d-flex justify-content-center align-items-center tw-invisible opacity-0 group-hover-item-visible group-hover-item-opacity-1 tw-scale-08 group-hover-item-scale-1 tw-rounded-lg pointer-event-none">
+            </div>
+            <div
+              class="mega-menu-item__buttons position-absolute top-0 tw-start-0 w-100 h-100 d-flex justify-content-center align-items-center flex-column tw-gap-4 tw-invisible opacity-0 group-hover-item-visible group-hover-item-opacity-1">
+              <a href="index-5.html"
+                class="btn btn-main hover-style-two button--stroke active-scale-094 tw-duration-100 d-inline-flex align-items-center justify-content-center tw-gap-3 group active--translate-y-2 tw-py-3 button-shape shape-bg-black tw-tracking-2-percent text-uppercase text-lg-res fw-semibold"
+                data-block="button">
+                <span class="button__flair"></span>
+                <span class="button__label">Live Preview</span>
+                <span
+                  class="tw-w-9 tw-h-9 bg-white text-main tw-text-lg rounded-circle d-flex justify-content-center align-items-center position-relative tw-duration-500 group-hover-bg-main-two group-hover-text-white">
+                  <i class="fa-regular fa-arrow-right-long"></i>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="tw-mt-4 text-center">
+          <a href="index-5.html"
+            class="text-heading hover-text-main fw-semibold tw-text-md text-capitalize line-clamp-1">Home Five</a>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="mega-menu-item group-item">
+        <div class="position-relative border border-neutral-200 tw-rounded-lg overflow-hidden">
+          <span class="d-block">
+            <img src="assets/images/thumbs/coming-soon-img.png" alt="Home Page Image"
+              class="tw-h-320-px w-100 object-fit-cover object-top">
+          </span>
+        </div>
+        <div class="tw-mt-4 text-center">
+          <span class="text-heading fw-semibold tw-text-md text-capitalize line-clamp-1">Home Six</span>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="mega-menu-item group-item">
+        <div class="position-relative border border-neutral-200 tw-rounded-lg overflow-hidden">
+          <span class="d-block">
+            <img src="assets/images/thumbs/coming-soon-img.png" alt="Home Page Image"
+              class="tw-h-320-px w-100 object-fit-cover object-top">
+          </span>
+        </div>
+        <div class="tw-mt-4 text-center">
+          <span class="text-heading fw-semibold tw-text-md text-capitalize line-clamp-1">Home Seven</span>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="mega-menu-item group-item">
+        <div class="position-relative border border-neutral-200 tw-rounded-lg overflow-hidden">
+          <span class="d-block">
+            <img src="assets/images/thumbs/coming-soon-img.png" alt="Home Page Image"
+              class="tw-h-320-px w-100 object-fit-cover object-top">
+          </span>
+        </div>
+        <div class="tw-mt-4 text-center">
+          <span class="text-heading fw-semibold tw-text-md text-capitalize line-clamp-1">Home Eight</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- mega menu end -->
+  </li>
+  <li class="nav-menu__item text-uppercase">
+    <a href="about.html">About</a>
+  </li>
+  <li class="nav-menu__item position-relative">
+    <a href="service.html">Servicios</a>
+  </li>
+
+  <li class="nav-menu__item has-submenu pages-menu text-uppercase">
+    <a href="javascript:void(0)">Pages</a>
+    <!-- mega menu start -->
+<div
+    class="mega-menu tw-p-6 tw-rounded-lg scroll-sm nav-submenu position-absolute tw-start-0 top-100 tw-w-max bg-white tw-rounded-md tw-duration-200 tw-z-99">
+    <div class="row g-4 row-cols-1 row-cols-lg-3 row-cols-xl-4">
+        <div class="col">
+            <div class="mega-menu-item group-item">
+                <span
+                    class="fw-bold text-uppercase text-heading d-block tw-pb-4 tw-mb-6 border-bottom border-neutral-300 tw-text-2xl font-heading border-bottom-black-main text-heading border-neutral-300">Homes</span>
+                <ul class="list-unstyled d-flex flex-column tw-gap-4">
+                    <li>
+                        <a href="index.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Home One
+                        </a>
+                    </li>
+                    <li>
+                        <a href="index-2.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Home Two
+                        </a>
+                    </li>
+                    <li>
+                        <a href="index-3.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Home Three
+                        </a>
+                    </li>
+                    <li>
+                        <a href="index-4.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Home Four
+                        </a>
+                    </li>
+                    <li>
+                        <a href="index-5.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Home Five
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="col">
+            <div class="mega-menu-item group-item">
+                <span
+                    class="fw-bold text-uppercase text-heading d-block tw-pb-4 tw-mb-6 border-bottom border-neutral-300 tw-text-2xl font-heading border-bottom-black-main text-heading border-neutral-300">Pages</span>
+                <ul class="list-unstyled d-flex flex-column tw-gap-4">
+                    <li>
+                        <a href="team.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Team
+                        </a>
+                    </li>
+                    <li>
+                        <a href="team-details.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Team Details
+                        </a>
+                    </li>
+                    <li>
+                        <a href="pricing-plan.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Pricing Plan
+                        </a>
+                    </li>
+                    <li>
+                        <a href="not-found.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Not Found
+                        </a>
+                    </li>
+                    <li>
+                        <a href="about.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            About Us
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="col">
+            <div class="mega-menu-item group-item">
+                <span
+                    class="fw-bold text-uppercase text-heading d-block tw-pb-4 tw-mb-6 border-bottom border-neutral-300 tw-text-2xl font-heading border-bottom-black-main text-heading border-neutral-300">Service Pages</span>
+                <ul class="list-unstyled d-flex flex-column tw-gap-4">
+                    <li>
+                        <a href="product.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Shop
+                        </a>
+                    </li>
+                    <li>
+                        <a href="product-details.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Shop Details
+                        </a>
+                    </li>
+                    <li>
+                        <a href="service.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Services
+                        </a>
+                    </li>
+                    <li>
+                        <a href="service-details.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Services Details
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="col">
+            <div class="mega-menu-item group-item">
+                <span
+                    class="fw-bold text-uppercase text-heading d-block tw-pb-4 tw-mb-6 border-bottom border-neutral-300 tw-text-2xl font-heading border-bottom-black-main text-heading border-neutral-300">Blog Pages</span>
+                <ul class="list-unstyled d-flex flex-column tw-gap-4">
+                    <li>
+                        <a href="blog.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Blog Standard
+                        </a>
+                    </li>
+                    <li>
+                        <a href="blog-details.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Blog Details
+                        </a>
+                    </li>
+                    <li>
+                        <a href="contact.html"
+                            class="nav-submenu__link text-heading fw-semibold w-100 text-uppercase d-block tw-py-1 tw-rounded hover-text-main d-flex align-items-center tw-gap-4">
+                            <span class="d-flex tw-leading-none">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Contact
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- mega menu end -->
+  </li>
+
+  <li class="nav-menu__item has-submenu position-relative">
+    <a href="javascript:void(0)">Shop</a>
+    <ul
+      class="nav-submenu scroll-sm position-absolute tw-start-0 top-100 tw-w-max bg-white tw-rounded-md overflow-hidden tw-p-2 tw-duration-200 tw-z-99 list-unstyled">
+      <li class="nav-submenu__item d-block tw-rounded tw-duration-200 position-relative">
+        <a href="product.html"
+          class="nav-submenu__link hover-bg-neutral-200 text-heading fw-semibold w-100 text-uppercase d-block tw-py-2 tw-px-305 tw-rounded">
+          Shop
+        </a>
+      </li>
+      <li class="nav-submenu__item d-block tw-rounded tw-duration-200 position-relative">
+        <a href="product-details.html"
+          class="nav-submenu__link hover-bg-neutral-200 text-heading fw-semibold w-100 text-uppercase d-block tw-py-2 tw-px-305 tw-rounded">Shop
+          Details</a>
+      </li>
+    </ul>
+  </li>
+  <li class="nav-menu__item position-relative">
+    <a href="blog.html">Blog</a>
+  </li>
+  <li class="nav-menu__item text-uppercase">
+    <a href="contact.html">Contact</a>
+  </li>
+</ul>
+<!-- Nav menu End  -->
+      </div>
+      <!-- Menu End  -->
+
+      <!-- Header Right start -->
+      <div class="d-lg-block d-none  align-self-center">
+        <div class="d-flex align-items-center tw-gap-5 flex-shrink-0">
+          <div class="position-relative d-xxl-flex d-none align-items-center justify-content-center">
+            <span class="tw-w-05 tw-h-8 bg-main"></span>
+            <span
+              class="tw-w-2 tw-h-2 bg-main rounded-circle position-absolute top-50 start-50 translate-middle"></span>
+          </div>
+
+          <div class="d-flex align-items-center tw-gap-3">
+            <button type="button"
+              class="tw-w-1105 tw-h-1105 bg-neutral-200 rounded-circle d-flex justify-content-center align-items-center hover-bg-main hover-text-white tw-duration-300 tw-text-xl">
+              <i class="fa-regular fa-basket-shopping"></i>
+            </button>
+            <button type="button"
+              class="tw-w-1105 tw-h-1105 bg-neutral-200 rounded-circle d-flex justify-content-center align-items-center hover-bg-main hover-text-white tw-duration-300 tw-text-xl search-popup__button">
+              <i class="fa-regular fa-magnifying-glass"></i>
+            </button>
+          </div>
+
+          <div class="d-xl-block d-none">
+            <a href="contact.html"
+              class="btn btn-main hover-style-one button--stroke active-scale-094 tw-duration-100 d-inline-flex align-items-center justify-content-center tw-gap-5 group active--translate-y-2 text-uppercase fw-bolder button-shape shape-bg-white tw-tracking-2-percent"
+              data-block="button">
+              <span class="button__flair"></span>
+              <span class="button__label ">Get Quote</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <button type="button" class="toggle-mobileMenu leading-none d-lg-none ms-3 text-heading tw-text-3xl">
+        <i class="fa-regular fa-bars-staggered"></i>
+      </button>
+      <!-- Header Right End  -->
+    </nav>
+  </div>
+</header>
+<!-- ==================== Header End Here ==================== -->
+
+<div id="smooth-wrapper" class="header-space">
+    <div id="smooth-content">
+        <main>
+
+            <!-- ==================== Breadcrumb Start Here ==================== -->
+<section class="breadcrumb bg-neutral-900 bg-img background-img mb-0"
+    data-background-image="assets/images/bg/banner-bg-img.png">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div>
+                    <h1 class="text-60-px text-center mb-lg-4 mb-md-3 mb-2 text-white text-capitalize"> Blog Standard</h1>
+                    <ul class="list-unstyled d-flex align-items-center justify-content-center tw-gap-4">
+                        <li>
+                            <a href="index.html" class="text-white hover--translate-y-1 hover-underline fw-bold tw-text-xl text-capitalize"> 
+                                <i class="las la-home"></i> Home
+                            </a>
+                        </li>
+                        <li>
+                            <span class="text-white tw-text-base tw-leading-none d-flex">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                        </li>
+                        <li>
+                            <span class="text-main fw-bold tw-text-xl text-capitalize"> Blog Standard </span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ==================== Breadcrumb End Here ==================== -->
+
+            <!-- =============================== Blog section start ============================= -->
+            <section class="vs-section space space-extra-bottom py-110">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-8">
+                            <div class="pe-lg-4">
+                                <div class="vs-blog">
+                                    <img src="assets/images/icons/vs-blog-ele1.svg" alt="blog elements"
+                                        class="vs-blog__ele1">
+                                    <div class="vs-blog__img--figure">
+                                        <a class="vs-blog__img--link w-100" href="blog-details.html">
+                                            <img src="assets/images/thumbs/vs-blog-b1-1.png" alt="vs blog"
+                                                class="vs-blog__img w-100">
+                                        </a>
+                                    </div>
+                                    <div class="vs-blog__content">
+                                        <div class="vs-blog__meta">
+                                            <a class="vs-blog__meta--link" href="#">
+                                                <i class="fa-regular fa-user"></i>By Admin
+                                            </a>
+                                            <a class="vs-blog__meta--link" href="#">
+                                                <i class="fa-regular fa-calendar-days"></i>January 20, 2026
+                                            </a>
+                                            <a class="vs-blog__meta--link" href="#">
+                                                <i class="fa-regular fa-tag"></i>0 comments
+                                            </a>
+                                        </div>
+                                        <a class="vs-blog__heading--link" href="blog-details.html">
+                                            <h2 class="vs-blog__heading">Auto Mechanic In History</h2>
+                                        </a>
+                                        <p class="vs-blog__desc">
+                                            Kids Hised sedaugue felis Phasellus gravida lacus quis eros.
+                                            aenean sapien tornt sed diam className efficitur mus morbi eros
+                                            dictum quam augue ac laor eet liglero comiodo consequat justo duis
+                                            turpis lorem elit tornt sed diam consectetur.
+                                        </p>
+                                        <a href="blog-details.html" class="vs-blog__link">
+                                            Read more<i class="fa-solid fa-arrow-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                                    <div class="position-relative tw-py-12 text-center tw-rounded-xl z-1 tw-mt-11 tw-px-4 tw-mb-11">
+                                        <img src="assets/images/bg/quote-cotent-bg.png" alt="quote bg" class="position-absolute top-0 start-0 w-100 h-100 z-n1">
+                                        <span class="d-block text-center">
+                                            <img src="assets/images/icons/quote-icon.png" alt="quote Icon">
+                                        </span>
+                                        <h2 class="h3 text-white tw-mb-2 tw-mt-2 text-capitalize">Electrical System investment risk Help update</h2>
+                                        <span class="fw-semibold text-white tw-text-base text-uppercase">by - jason statham</span>
+                                    </div>
+                                <div class="vs-blog">
+                                    <img src="assets/images/icons/vs-blog-ele1.svg" alt="blog elements"
+                                        class="vs-blog__ele1">
+                                    <div class="vs-blog__img--figure">
+                                        <a class="vs-blog__img--link w-100" href="blog-details.html">
+                                            <img src="assets/images/thumbs/vs-blog-b1-2.png" alt="vs blog"
+                                                class="vs-blog__img w-100">
+                                        </a>
+                                    </div>
+                                    <div class="vs-blog__content">
+                                        <div class="vs-blog__meta">
+                                            <a class="vs-blog__meta--link" href="#">
+                                                <i class="fa-regular fa-user"></i>By Admin
+                                            </a>
+                                            <a class="vs-blog__meta--link" href="#">
+                                                <i class="fa-regular fa-calendar-days"></i>January 20, 2026
+                                            </a>
+                                            <a class="vs-blog__meta--link" href="#">
+                                                <i class="fa-regular fa-tag"></i>0 comments
+                                            </a>
+                                        </div>
+                                        <a class="vs-blog__heading--link" href="blog-details.html">
+                                            <h2 class="vs-blog__heading">Electrical System In Your Car</h2>
+                                        </a>
+                                        <p class="vs-blog__desc">
+                                            Kids Hised sedaugue felis Phasellus gravida lacus quis eros.
+                                            aenean sapien tornt sed diam className efficitur mus morbi eros
+                                            dictum quam augue ac laor eet liglero comiodo consequat justo duis
+                                            turpis lorem elit tornt sed diam consectetur.
+                                        </p>
+                                        <a href="blog-details.html" class="vs-blog__link">
+                                            Read more<i class="fa-solid fa-arrow-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="vs-blog">
+                                    <img src="assets/images/icons/vs-blog-ele1.svg" alt="blog elements"
+                                        class="vs-blog__ele1">
+                                    <div class="vs-blog__img--figure">
+                                        <a class="vs-blog__img--link w-100" href="blog-details.html">
+                                            <img src="assets/images/thumbs/vs-blog-b1-3.png" alt="vs blog"
+                                                class="vs-blog__img w-100">
+                                        </a>
+                                    </div>
+                                    <div class="vs-blog__content">
+                                        <div class="vs-blog__meta">
+                                            <a class="vs-blog__meta--link" href="#">
+                                                <i class="fa-regular fa-user"></i>By Admin
+                                            </a>
+                                            <a class="vs-blog__meta--link" href="#">
+                                                <i class="fa-regular fa-calendar-days"></i>January 20, 2026
+                                            </a>
+                                            <a class="vs-blog__meta--link" href="#">
+                                                <i class="fa-regular fa-tag"></i>0 comments
+                                            </a>
+                                        </div>
+                                        <a class="vs-blog__heading--link" href="blog-details.html">
+                                            <h2 class="vs-blog__heading">Automobile Issues & Solutions</h2>
+                                        </a>
+                                        <p class="vs-blog__desc">
+                                            Kids Hised sedaugue felis Phasellus gravida lacus quis eros.
+                                            aenean sapien tornt sed diam className efficitur mus morbi eros
+                                            dictum quam augue ac laor eet liglero comiodo consequat justo duis
+                                            turpis lorem elit tornt sed diam consectetur.
+                                        </p>
+                                        <a href="blog-details.html" class="vs-blog__link">
+                                            Read more<i class="fa-solid fa-arrow-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                                <ul class="list-unstyled vs-pagination mt-res-60-px d-flex tw-gap-3 flex-wrap">
+    <li class="">
+        <a href="javascript:void(0)"
+            class="tw-h-12 tw-w-13 bg-neutral-200 hover-bg-main hover-text-white tw-duration-300 text-heading tw-text-xl d-flex justify-content-center align-items-center tw-rounded-md fw-bold">
+            <i class="fa-solid fa-angles-left"></i>
+        </a>
+    </li>
+    <li class="">
+        <a href="javascript:void(0)"
+            class="tw-h-12 tw-w-13 bg-neutral-200 hover-bg-main hover-text-white tw-duration-300 text-heading tw-text-xl d-flex justify-content-center align-items-center tw-rounded-md fw-bold">
+            01
+        </a>
+    </li>
+    <li class="">
+        <a href="javascript:void(0)"
+            class="tw-h-12 tw-w-13 bg-neutral-200 hover-bg-main hover-text-white tw-duration-300 text-heading tw-text-xl d-flex justify-content-center align-items-center tw-rounded-md fw-bold">
+            02
+        </a>
+    </li>
+    <li class="">
+        <a href="javascript:void(0)"
+            class="tw-h-12 tw-w-13 bg-neutral-200 hover-bg-main hover-text-white tw-duration-300 text-heading tw-text-xl d-flex justify-content-center align-items-center tw-rounded-md fw-bold">
+            03
+        </a>
+    </li>
+    <li class="">
+        <a href="javascript:void(0)"
+            class="tw-h-12 tw-w-13 bg-neutral-200 hover-bg-main hover-text-white tw-duration-300 text-heading tw-text-xl d-flex justify-content-center align-items-center tw-rounded-md fw-bold">
+            <i class="fa-solid fa-angles-right"></i>
+        </a>
+    </li>
+</ul>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <!-- Blog sidebar start -->
+<div class="sidebar-area">
+    <div class="widget widget--search">
+        <h3 class="wp-block-heading border-bottom-black-main text-heading border-neutral-300 tw-pb-5">
+            Search </h3>
+        <form action="#" class="wp-block-search">
+            <div class="wp-block-search__inside-wrapper">
+                <input class="wp-block-search__input" id="wp-block-search__input-1" placeholder="Search" type="search"
+                    name="s">
+                <button aria-label="Search" class="wp-block-search__button" type="submit">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+        </form>
+    </div>
+    <div class="widget">
+        <div class="widget_categories">
+            <h3 class="wp-block-heading border-bottom-black-main text-heading border-neutral-300 tw-pb-5">
+                Categories </h3>
+            <ul class="list-unstyled">
+                <li>
+                    <a href="blog-details.html">
+                        <span class="">
+                            <span class="icon">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Vehicle While Driving
+                        </span>
+                        <span class="number">
+                            03
+                        </span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="blog-details.html">
+                        <span class="">
+                            <span class="icon">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Car's Air Filters
+                        </span>
+                        <span class="number">
+                            03
+                        </span>
+                    </a>
+                </li>
+                <li>
+                    <a href="blog-details.html">
+                        <span class="">
+                            <span class="icon">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Automobile Solutions
+                        </span>
+                        <span class="number">
+                            03
+                        </span>
+                    </a>
+                </li>
+                <li>
+                    <a href="blog-details.html">
+                        <span class="">
+                            <span class="icon">
+                                <i class="fa-solid fa-angles-right"></i>
+                            </span>
+                            Vehicle While Driving
+                        </span>
+                        <span class="number">
+                            03
+                        </span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="widget">
+        <h3 class="wp-block-heading border-bottom-black-main text-heading border-neutral-300 tw-pb-5">
+            Recent Post </h3>
+        <div class="recent-post-wrap">
+            <div class="recent-post">
+                <div class="media-img">
+                    <a href="blog-details.html">
+                        <img src="assets/images/thumbs/blog-rcp-1-1.png" alt="Toddly Blog Recent Post Image">
+                    </a>
+                </div>
+                <div class="media-body">
+                    <div class="recent-post-meta">
+                        <span>
+                            April 27, 2025
+                        </span>
+                    </div>
+                    <h4 class="post-title">
+                        <a href="blog-details.html">auto mechanic in History</a>
+                    </h4>
+                </div>
+            </div>
+            <div class="recent-post">
+                <div class="media-img">
+                    <a href="blog-details.html">
+                        <img src="assets/images/thumbs/blog-rcp-1-2.png" alt="Toddly Blog Recent Post Image">
+                    </a>
+                </div>
+                <div class="media-body">
+                    <div class="recent-post-meta">
+                        <span>
+                            April 28, 2025
+                        </span>
+                    </div>
+                    <h4 class="post-title">
+                        <a href="blog-details.html">Indications That Car Needs Repair</a>
+                    </h4>
+                </div>
+            </div>
+            <div class="recent-post">
+                <div class="media-img">
+                    <a href="blog-details.html">
+                        <img src="assets/images/thumbs/blog-rcp-1-3.png" alt="Toddly Blog Recent Post Image">
+                    </a>
+                </div>
+                <div class="media-body">
+                    <div class="recent-post-meta">
+                        <span>
+                            April 29, 2025
+                        </span>
+                    </div>
+                    <h4 class="post-title">
+                        <a href="blog-details.html">Updating on Electrical System</a>
+                    </h4>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="widget p-0">
+        <div class="tw-rounded-xl tw-pt-14 tw-px-36-px bg-img background-img overflow-hidden z-1"
+            data-background-image="assets/images/bg/service-details-promo-img.png">
+            <div class="tw-mb-15 tw-pb-15">
+                <div class="tw-pb-15 tw-mb-6">
+                    <span class="fw-bold text-uppercase text-main d-block tw-mb-205">Auto
+                        service</span>
+                    <h3 class="h4 text-white text-uppercase max-w-310-px">get a free quick
+                        solution</h3>
+                    <div class="tw-mt-405">
+                        <a href="contact.html"
+                            class="btn btn-main hover-style-two button--stroke active-scale-094 tw-duration-100 d-inline-flex align-items-center justify-content-center tw-gap-5 group active--translate-y-2 text-uppercase fw-bolder tw-tracking-2-percent"
+                            data-block="button">
+                            <span class="button__flair"></span>
+                            <span class="button__label">
+                                get support
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="widget">
+        <h3 class="wp-block-heading border-bottom-black-main text-heading border-neutral-300 tw-pb-5">
+            tags </h3>
+        <div class="tagcloud">
+            <a href="#" class="tag-cloud-link">Vehicle</a>
+            <a href="#" class="tag-cloud-link">Battery</a>
+            <a href="#" class="tag-cloud-link">car wash</a>
+            <a href="#" class="tag-cloud-link">engine oil</a>
+            <a href="#" class="tag-cloud-link">safety while</a>
+        </div>
+    </div>
+
+</div>
+<!-- Blog sidebar end -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- =============================== Blog section end ============================= -->
+
+            <!-- ============================= Footer two sections start ============================= -->
+<footer class="footer position-relative z-1 mt-auto">
+    <div class="pb-80-px pt-110 bg-main-two">
+        <div class="container container-two">
+            <div class="row gy-5">
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+                    <div class="max-w-370-px">
+                        <a href="index.html" class="">
+                            <img src="assets/images/logo/logo.png" alt="Logo">
+                        </a>
+                        <p class="text-dark-light tw-mt-8 fw-medium text-capitalize">In vestibulum quis enim finibus
+                            accumsan.
+                            Vestibulum nec gravida enim.</p>
+                        <div class="d-flex align-items-center tw-gap-3 tw-mt-7">
+                            <span class="text-main text-40-px tw-pe-1">
+                                <i class="fa-regular fa-phone-volume"></i>
+                            </span>
+                            <span class="tw-h-12 tw-w-05 bg-neutral-700"></span>
+                            <div class="">
+                                <a href="tel:+1999888666" class="text--white fw-semibold h3 hover-text-main">+1 999
+                                    888 666</a>
+                                <span class="tw-text-base text-uppercase text-main d-block fw-bold tw-mt-1">Follow
+                                    on:</span>
+                            </div>
+                        </div>
+                        <div class="tw-mt-705 d-flex align-items-center tw-gap-4">
+                            <span class="fw-bold text-dark-light text-capitalize">Follow on:</span>
+                            <div class="d-flex align-items-center tw-gap-1">
+                                <span class="tw-h-6 tw-w-05 bg-neutral-700"></span>
+                                <span class="tw-h-4 tw-w-05 bg-neutral-700"></span>
+                            </div>
+                            <ul class="list-unstyled d-flex align-items-center tw-gap-105">
+                                <li class="">
+                                    <a href="https://www.facebook.com"
+                                        class="tw-w-11 tw-h-11 bg-dark-light text--white tw-text-base d-flex justify-content-center align-items-center rounded-circle hover-text-main tw-duration-300 border border-white-10">
+                                        <i class="fa-brands fa-twitter"></i>
+                                    </a>
+                                </li>
+                                <li class="">
+                                    <a href="https://www.facebook.com"
+                                        class="tw-w-11 tw-h-11 bg-dark-light text--white tw-text-base d-flex justify-content-center align-items-center rounded-circle hover-text-main tw-duration-300 border border-white-10">
+                                        <i class="fa-brands fa-linkedin-in"></i>
+                                    </a>
+                                </li>
+                                <li class="">
+                                    <a href="https://www.facebook.com"
+                                        class="tw-w-11 tw-h-11 bg-dark-light text--white tw-text-base d-flex justify-content-center align-items-center rounded-circle hover-text-main tw-duration-300 border border-white-10">
+                                        <i class="fa-brands fa-facebook-f"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 col-md-6" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">
+                    <div class="">
+                        <h3 class="h4 border-bottom-black-main text-white tw-pb-5 tw-mb-9 max-w-275-px">Useful Links </h3>
+                        <div class="d-flex flex-sm-row flex-column tw-gap-5 justify-content-between pe-xl-5">
+                            <div class="d-flex flex-column tw-gap-5">
+                                <div class="d-flex align-items-center tw-gap-3">
+                                    <span class="d-flex text-main tw-text-lg">
+                                        <i class="fa-regular fa-angles-right"></i>
+                                    </span>
+                                    <a href="javascript:void(0)"
+                                        class="text-dark-light fw-bold hover-text-white hover-underline text-capitalize">Help
+                                        center</a>
+                                </div>
+                                <div class="d-flex align-items-center tw-gap-3">
+                                    <span class="d-flex text-main tw-text-lg">
+                                        <i class="fa-regular fa-angles-right"></i>
+                                    </span>
+                                    <a href="javascript:void(0)"
+                                        class="text-dark-light fw-bold hover-text-white hover-underline text-capitalize">About
+                                        Us</a>
+                                </div>
+                                <div class="d-flex align-items-center tw-gap-3">
+                                    <span class="d-flex text-main tw-text-lg">
+                                        <i class="fa-regular fa-angles-right"></i>
+                                    </span>
+                                    <a href="javascript:void(0)"
+                                        class="text-dark-light fw-bold hover-text-white hover-underline text-capitalize">Plans
+                                        Refund
+                                        Policy</a>
+                                </div>
+                                <div class="d-flex align-items-center tw-gap-3">
+                                    <span class="d-flex text-main tw-text-lg">
+                                        <i class="fa-regular fa-angles-right"></i>
+                                    </span>
+                                    <a href="javascript:void(0)"
+                                        class="text-dark-light fw-bold hover-text-white hover-underline text-capitalize">Testimonials</a>
+                                </div>
+                                <div class="d-flex align-items-center tw-gap-3">
+                                    <span class="d-flex text-main tw-text-lg">
+                                        <i class="fa-regular fa-angles-right"></i>
+                                    </span>
+                                    <a href="javascript:void(0)"
+                                        class="text-dark-light fw-bold hover-text-white hover-underline text-capitalize">Pricing</a>
+                                </div>
+                            </div>
+                            <div class="d-flex flex-column tw-gap-5">
+                                <div class="d-flex align-items-center tw-gap-3">
+                                    <span class="d-flex text-main tw-text-lg">
+                                        <i class="fa-regular fa-angles-right"></i>
+                                    </span>
+                                    <a href="javascript:void(0)"
+                                        class="text-dark-light fw-bold hover-text-white hover-underline text-capitalize">Help
+                                        center</a>
+                                </div>
+                                <div class="d-flex align-items-center tw-gap-3">
+                                    <span class="d-flex text-main tw-text-lg">
+                                        <i class="fa-regular fa-angles-right"></i>
+                                    </span>
+                                    <a href="javascript:void(0)"
+                                        class="text-dark-light fw-bold hover-text-white hover-underline text-capitalize">About
+                                        Us</a>
+                                </div>
+                                <div class="d-flex align-items-center tw-gap-3">
+                                    <span class="d-flex text-main tw-text-lg">
+                                        <i class="fa-regular fa-angles-right"></i>
+                                    </span>
+                                    <a href="javascript:void(0)"
+                                        class="text-dark-light fw-bold hover-text-white hover-underline text-capitalize">Plans
+                                        Refund
+                                        Policy</a>
+                                </div>
+                                <div class="d-flex align-items-center tw-gap-3">
+                                    <span class="d-flex text-main tw-text-lg">
+                                        <i class="fa-regular fa-angles-right"></i>
+                                    </span>
+                                    <a href="javascript:void(0)"
+                                        class="text-dark-light fw-bold hover-text-white hover-underline text-capitalize">Testimonials</a>
+                                </div>
+                                <div class="d-flex align-items-center tw-gap-3">
+                                    <span class="d-flex text-main tw-text-lg">
+                                        <i class="fa-regular fa-angles-right"></i>
+                                    </span>
+                                    <a href="javascript:void(0)"
+                                        class="text-dark-light fw-bold hover-text-white hover-underline text-capitalize">Pricing</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500">
+                    <div class="">
+                        <h3 class="h4 border-bottom-black-main text-white tw-pb-5 tw-mb-9">instagram </h3>
+                        <div class="d-grid tw-gap-3 grid-col-3">
+                            <a href="assets/images/thumbs/gallery-small-img1.png"
+                                class="gallery-popup tw-rounded-lg border border-2 border-main overflow-hidden hover-item-overlay position-relative">
+                                <img src="assets/images/thumbs/gallery-small-img1.png" alt="Gallery Image 1"
+                                    class="w-100 h-100 object-fit-cover">
+                            </a>
+                            <a href="assets/images/thumbs/gallery-small-img2.png"
+                                class="gallery-popup tw-rounded-lg border border-2 border-main overflow-hidden hover-item-overlay position-relative">
+                                <img src="assets/images/thumbs/gallery-small-img2.png" alt="Gallery Image 2"
+                                    class="w-100 h-100 object-fit-cover">
+                            </a>
+                            <a href="assets/images/thumbs/gallery-small-img3.png"
+                                class="gallery-popup tw-rounded-lg border border-2 border-main overflow-hidden hover-item-overlay position-relative">
+                                <img src="assets/images/thumbs/gallery-small-img3.png" alt="Gallery Image 3"
+                                    class="w-100 h-100 object-fit-cover">
+                            </a>
+                            <a href="assets/images/thumbs/gallery-small-img4.png"
+                                class="gallery-popup tw-rounded-lg border border-2 border-main overflow-hidden hover-item-overlay position-relative">
+                                <img src="assets/images/thumbs/gallery-small-img4.png" alt="Gallery Image 4"
+                                    class="w-100 h-100 object-fit-cover">
+                            </a>
+                            <a href="assets/images/thumbs/gallery-small-img5.png"
+                                class="gallery-popup tw-rounded-lg border border-2 border-main overflow-hidden hover-item-overlay position-relative">
+                                <img src="assets/images/thumbs/gallery-small-img5.png" alt="Gallery Image 5"
+                                    class="w-100 h-100 object-fit-cover">
+                            </a>
+                            <a href="assets/images/thumbs/gallery-small-img6.png"
+                                class="gallery-popup tw-rounded-lg border border-2 border-main overflow-hidden hover-item-overlay position-relative">
+                                <img src="assets/images/thumbs/gallery-small-img6.png" alt="Gallery Image 6"
+                                    class="w-100 h-100 object-fit-cover">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+      <!-- bottom Footer -->
+  <div class="border-top bg-main border-dashed border-neutral-800 border-0 tw-py-8 position-relative z-1">
+    <div class="container container-two">
+      <div class="d-flex align-items-center justify-content-between tw-gap-4 flex-wrap">
+        <p class="text-white text-line-1 fw-semibold">
+          &copy; Copyright 2026
+          <span class="fw-semibold text-heading">AUTOFX</span>
+          .All Rights Reserved By
+          <a href="https://themeforest.net/user/vecuro_themes"
+            class="fw-semibold text-heading hover-underline hover-text-white">Vecuro</a>
+        </p>
+        <div class="mb-0 aos-init">
+          <img src="assets/images/thumbs/payment-method-image.png" alt="Payment Method Image">
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+<!-- ============================= Footer two sections end ============================= -->
+
+        </main>
+    </div>
+</div>
+
+<!-- Jquery js -->
+<script src="assets/js/jquery-3.7.1.min.js"></script>
+<!-- Bootstrap Bundle Js -->
+<script src="assets/js/boostrap.bundle.min.js"></script>
+<!-- aos -->
+<script src="assets/js/aos.js"></script>
+<!-- GSAP Plugins -->
+<script src="assets/js/gsap-plugin.js"></script>
+<!-- custom GSAP -->
+<script src="assets/js/custom-gsap.js"></script>
+<!-- swiper -->
+<script src="assets/js/swiper-bundle.min.js"></script>
+<!-- swiper -->
+<script src="assets/js/magnific-popup.min.js"></script>
+<!-- counter up -->
+<script src="assets/js/counterup.min.js"></script>
+<!-- count down -->
+<script src="assets/js/count-down.js"></script>
+<!-- main js -->
+<script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

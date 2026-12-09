@@ -70,7 +70,7 @@
       if (FileName === "" || FileName === "index.html" || FileName === "index-2.html" || FileName === "index-3.html" || FileName === "index-4.html" || FileName === "index-5.html" || FileName === "index-6.html" ) {
         // Keep the activePage class on the Home link
         selector
-          .find("li.nav-menu__item.has-submenu")
+          .find("li.nav-menu__item")
           .eq(0)
           .addClass("activePage");
       } else {

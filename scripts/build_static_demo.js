@@ -3,7 +3,8 @@ const path = require("node:path");
 
 const root = path.resolve(__dirname, "..");
 const dist = path.join(root, "dist");
-const page = "index.html";
+const pages = ["index.html", "about.html", "contact.html", "product.html", "blog.html", "service.html"];
+const publishedPages = new Set(pages);
 const formPattern = /(<form\b[^>]*>)(.*?)(<\/form\s*>)/gis;
 const linkPattern = /(?<prefix>\bhref\s*=\s*)(?<quote>["'])(?<url>[^"']+)\k<quote>/gi;
 const formAttributesPattern =
@@ -43,13 +44,22 @@ function makeFormStatic(_match, opening, content, closing) {
   return opening + content + closing;
 }
 
-function keepLinksOnHome(match, prefix, quote, url) {
+function keepPublishedPageLinks(match, prefix, quote, url) {
   const isLocalPage = /^(?:\.\/)?[\w-]+\.html(?:[?#].*)?$/i.test(url);
   const pageName = url.replace(/^\.\//, "").split(/[?#]/, 1)[0].toLowerCase();
 
-  return isLocalPage && pageName !== "index.html"
+  return isLocalPage && !publishedPages.has(pageName)
     ? `${prefix}${quote}#${quote}`
     : match;
+}
+
+function hasUnpublishedLocalPageLink(html) {
+  return [...html.matchAll(linkPattern)].some((match) => {
+    const url = match.groups.url;
+    const isLocalPage = /^(?:\.\/)?[\w-]+\.html(?:[?#].*)?$/i.test(url);
+    const pageName = url.replace(/^\.\//, "").split(/[?#]/, 1)[0].toLowerCase();
+    return isLocalPage && !publishedPages.has(pageName);
+  });
 }
 
 async function main() {
@@ -60,28 +70,25 @@ async function main() {
   });
   await fs.writeFile(path.join(dist, ".nojekyll"), "");
 
-  let html = await fs.readFile(path.join(root, page), "utf8");
-  html = html.replace(
-    /\s*<link\s+rel=["']manifest["']\s+href=["']\/manifest\.json["']\s*\/?>/gi,
-    "",
-  );
-  html = html.replace(formPattern, makeFormStatic);
-  html = html.replace(linkPattern, keepLinksOnHome);
+  for (const page of pages) {
+    let html = await fs.readFile(path.join(root, page), "utf8");
+    html = html.replace(
+      /\s*<link\s+rel=["']manifest["']\s+href=["']\/manifest\.json["']\s*\/?>/gi,
+      "",
+    );
+    html = html.replace(formPattern, makeFormStatic);
+    html = html.replace(linkPattern, keepPublishedPageLinks);
 
-  const remainingPageLink = [...html.matchAll(linkPattern)].some((match) => {
-    const url = match.groups.url;
-    const isLocalPage = /^(?:\.\/)?[\w-]+\.html(?:[?#].*)?$/i.test(url);
-    const pageName = url.replace(/^\.\//, "").split(/[?#]/, 1)[0].toLowerCase();
-    return isLocalPage && pageName !== "index.html";
-  });
-  if (html.includes("contact-form.php") || html.includes("/manifest.json")) {
-    throw new Error("Static output still has a server-only reference.");
-  }
-  if (remainingPageLink) {
-    throw new Error("Static output still links to another HTML page.");
+    if (html.includes("contact-form.php") || html.includes("/manifest.json")) {
+      throw new Error(`${page} still has a server-only reference.`);
+    }
+    if (hasUnpublishedLocalPageLink(html)) {
+      throw new Error(`${page} still links to an unpublished HTML page.`);
+    }
+
+    await fs.writeFile(path.join(dist, page), html, "utf8");
   }
 
-  await fs.writeFile(path.join(dist, page), html, "utf8");
   const stylesheet = path.join(dist, "assets", "css", "main.css");
   await fs.appendFile(
     stylesheet,
