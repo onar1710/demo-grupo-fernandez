@@ -3,7 +3,16 @@ const path = require("node:path");
 
 const root = path.resolve(__dirname, "..");
 const dist = path.join(root, "dist");
-const pages = ["index.html", "about.html", "contact.html", "product.html", "blog.html", "service.html"];
+const pages = [
+  "index.html",
+  "about.html",
+  "contact.html",
+  "product.html",
+  "blog.html",
+  "blog-filtros.html",
+  "blog-grupo-fernandez.html",
+  "service.html",
+];
 const publishedPages = new Set(pages);
 const formPattern = /(<form\b[^>]*>)(.*?)(<\/form\s*>)/gis;
 const linkPattern = /(?<prefix>\bhref\s*=\s*)(?<quote>["'])(?<url>[^"']+)\k<quote>/gi;

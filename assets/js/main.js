@@ -256,6 +256,8 @@
     // ================================= Banner slider End =========================
 
     // ================================= Brand slider Start =========================
+    var brandSlideCount = document.querySelectorAll(".brand-one-slider .swiper-slide").length;
+    var maxBrandSlides = Math.min(5, Math.max(1, brandSlideCount - 1));
     var brandOneSlider = new Swiper(".brand-one-slider", {
       autoplay: {
         delay: 2000,
@@ -264,22 +266,22 @@
       speed: 1000,
       grabCursor: true,
       loop: true,
-      slidesPerView: 5,
+      slidesPerView: maxBrandSlides,
       breakpoints: {
         300: {
-          slidesPerView: 3,
+          slidesPerView: Math.min(3, maxBrandSlides),
         },
         575: {
-          slidesPerView: 3,
+          slidesPerView: Math.min(3, maxBrandSlides),
         },
         768: {
-          slidesPerView: 4,
+          slidesPerView: Math.min(4, maxBrandSlides),
         },
         992: {
-          slidesPerView: 5,
+          slidesPerView: maxBrandSlides,
         },
         1200: {
-          slidesPerView: 5,
+          slidesPerView: maxBrandSlides,
         },
       },
     });
