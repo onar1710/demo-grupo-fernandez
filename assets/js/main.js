@@ -269,7 +269,7 @@
       slidesPerView: maxBrandSlides,
       breakpoints: {
         300: {
-          slidesPerView: Math.min(3, maxBrandSlides),
+          slidesPerView: Math.min(2, maxBrandSlides),
         },
         575: {
           slidesPerView: Math.min(3, maxBrandSlides),
@@ -584,6 +584,51 @@
       type: "image",
       gallery: {
         enabled: true,
+      },
+    });
+
+    $(".portfolio-popup").magnificPopup({
+      items: Array.from({ length: 41 }, function (_, index) {
+        return {
+          src: "assets/images/portafolio-cliente/" + String(index + 1).padStart(2, "0") + ".jpg",
+          title: "Portafolio Grupo Fernández",
+        };
+      }),
+      type: "image",
+      mainClass: "mfp-fade portfolio-viewer",
+      closeOnContentClick: false,
+      tClose: "Cerrar (Esc)",
+      tLoading: "Cargando página...",
+      image: {
+        titleSrc: "title",
+        tError: "No se pudo cargar la página. Inténtalo de nuevo.",
+      },
+      gallery: {
+        enabled: true,
+        tPrev: "Página anterior",
+        tNext: "Página siguiente",
+        tCounter: "%curr% de %total%",
+      },
+      callbacks: {
+        open: function () {
+          this.wrap.attr({
+            role: "dialog",
+            "aria-modal": "true",
+            "aria-label": "Portafolio de Grupo Fernández",
+          });
+        },
+        afterChange: function () {
+          this.content.find(".mfp-img").attr("alt", "Página " + (this.index + 1) + " del portafolio");
+          this.content.find(".mfp-title").text("Portafolio Grupo Fernández · ").append(
+            $("<a>", {
+              href: this.currItem.src,
+              target: "_blank",
+              rel: "noopener noreferrer",
+              text: "Ver página ampliada",
+            })
+          );
+          this.wrap.find(".mfp-close").attr("aria-label", "Cerrar portafolio");
+        },
       },
     });
     // ============== Magnific Popup Js End =======================

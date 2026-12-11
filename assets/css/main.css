@@ -6017,6 +6017,24 @@ header.bg-white .nav-menu__item.pages-menu:hover > a {
     z-index: 1;
 }
 
+.brand-one-slider {
+    padding-block: 12px;
+}
+
+.brand-one-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 60px;
+    overflow: hidden;
+}
+
+.brand-one-logo img {
+    width: min(144px, calc(100% - 16px));
+    height: auto;
+}
+
 .brand-one::before, .brand-one::after {
     position: absolute;
     content: "";
