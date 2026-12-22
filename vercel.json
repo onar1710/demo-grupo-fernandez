@@ -2,5 +2,20 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "buildCommand": "node scripts/build_static_demo.js",
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "redirects": [
+    { "source": "/about.html", "destination": "/quienes-somos", "statusCode": 301 },
+    { "source": "/service.html", "destination": "/servicio", "statusCode": 301 },
+    { "source": "/contact.html", "destination": "/contacto", "statusCode": 301 },
+    { "source": "/marcas", "destination": "/product.html", "statusCode": 301 },
+    { "source": "/uberlub", "destination": "/product.html", "statusCode": 301 },
+    { "source": "/eok-topasia", "destination": "/product.html", "statusCode": 301 },
+    { "source": "/nuestras-marcas", "destination": "/servicio", "statusCode": 301 },
+    { "source": "/politicasdeprivacidad", "destination": "/contacto", "statusCode": 301 }
+  ],
+  "rewrites": [
+    { "source": "/quienes-somos", "destination": "/about.html" },
+    { "source": "/servicio", "destination": "/service.html" },
+    { "source": "/contacto", "destination": "/contact.html" }
+  ]
 }
