@@ -577,6 +577,37 @@
       removalDelay: 300,
       mainClass: "mfp-fade",
     });
+
+    $(".hero-video").magnificPopup({
+      items: { src: "#hero-video" },
+      type: "inline",
+      removalDelay: 300,
+      mainClass: "mfp-fade",
+      closeBtnInside: false,
+      tClose: "Cerrar video (Esc)",
+      callbacks: {
+        open: function () {
+          var video = this.content.find("video")[0];
+          var notice = this.content.find("[role='status']")[0];
+          this.wrap.attr({
+            role: "dialog",
+            "aria-modal": "true",
+            "aria-label": "Video de Grupo Fernández",
+          });
+          this.wrap.find(".mfp-close").attr("aria-label", "Cerrar video");
+          notice.hidden = true;
+          video.play().catch(function (error) {
+            notice.textContent = error.name === "NotAllowedError"
+              ? "Pulsa reproducir en el video para comenzar."
+              : "No se pudo reproducir el video. Comprueba tu conexión e inténtalo de nuevo.";
+            notice.hidden = false;
+          });
+        },
+        beforeClose: function () {
+          this.content.find("video")[0].pause();
+        },
+      },
+    });
     // ========================= magnific Popup Js End =====================
 
     // ============== Magnific Popup Js Start =======================

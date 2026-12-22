@@ -8,6 +8,7 @@ const pages = [
   "about.html",
   "contact.html",
   "product.html",
+  "product-details.html",
   "blog.html",
   "blog-filtros.html",
   "blog-grupo-fernandez.html",
