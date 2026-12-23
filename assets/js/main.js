@@ -608,6 +608,28 @@
         },
       },
     });
+    $(".appointment-popup").magnificPopup({
+      type: "inline",
+      removalDelay: 300,
+      mainClass: "mfp-fade",
+      closeBtnInside: false,
+      tClose: "Cerrar agenda (Esc)",
+      callbacks: {
+        open: function () {
+          var frame = this.content.find("iframe");
+          this.wrap.attr({
+            role: "dialog",
+            "aria-modal": "true",
+            "aria-label": "Agenda una reunión comercial",
+          });
+          this.wrap.find(".mfp-close").attr("aria-label", "Cerrar agenda");
+          frame.attr("src", frame.attr("data-src"));
+        },
+        close: function () {
+          this.content.find("iframe").removeAttr("src");
+        },
+      },
+    });
     // ========================= magnific Popup Js End =====================
 
     // ============== Magnific Popup Js Start =======================
